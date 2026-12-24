@@ -1,6 +1,3 @@
-# 1106 next to 1189, as it is and with a real QueryParams in its test; the new 1279; the group again
-1106+1189+1223+line:full
+# 1106 with two changed lines in its test: alone, and next to 1189
+1106+1223+line+real-query-params:full
 1106+1189+1223+line+real-query-params:full
-1279:lint
-@fits+1223+line:full
-@fits:lint

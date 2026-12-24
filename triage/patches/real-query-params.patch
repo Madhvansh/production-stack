@@ -1,5 +1,5 @@
 diff --git a/src/tests/test_reset_prefix_cache.py b/src/tests/test_reset_prefix_cache.py
-index 2687598..35256df 100644
+index 2687598..47abb9e 100644
 --- a/src/tests/test_reset_prefix_cache.py
 +++ b/src/tests/test_reset_prefix_cache.py
 @@ -13,6 +13,7 @@ import json
@@ -18,4 +18,13 @@ index 2687598..35256df 100644
 +    request.query_params = QueryParams(query_params)
      request.body = AsyncMock(return_value=body)
      return request
+ 
+@@ -115,7 +116,7 @@ async def test_reset_prefix_cache_relays_real_response_body(request_body):
+     # Correct upstream URL and forwarded params (id excluded).
+     call_args = mock_client.post.call_args
+     assert call_args.args[0] == "http://engine-x:8000/reset_prefix_cache"
+-    assert call_args.kwargs["params"] == {"reset_external": "true"}
++    assert dict(call_args.kwargs["params"]) == {"reset_external": "true"}
+     mock_response.json.assert_awaited_once()
+ 
  
