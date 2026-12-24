@@ -323,7 +323,12 @@ def upgrade(tree, entry, main):
     code, out = run(["helm", "dependency", "build", "helm"], cwd=tree)
     if code:
         return False, "the chart's dependencies can't be fetched", {}, tail(out)
-    refused, kinds, log = [], set(), []
+    refused, kinds, log, labels = [], set(), [], {}
+
+    def services(name):
+        """How many Services each spelling of the label finds. Helm writes its own into every object it installs."""
+        return {value: len(run(["kubectl", "get", "services", "--namespace", name, "--selector", f"app.kubernetes.io/managed-by in ({value})", "--output", "name"])[1].split()) for value in ("Helm", "helm")}
+
     for example in EXAMPLES:
         name = f"{entry['entry'].replace('+', '-').replace('@', '')}-{example[:2]}".lower()
         name = f"t{name}"
@@ -331,13 +336,16 @@ def upgrade(tree, entry, main):
         code, out = run(["helm", "install", name, *rest, "--create-namespace"], cwd=base)
         if code:
             return False, f"main's own chart can't be installed with values-{example}.yaml", {}, tail(out)
+        labels[example] = {"installed": services(name)}
         code, out = run(["helm", "upgrade", name, *rest], cwd=tree)
+        labels[example]["upgraded"] = services(name)
         if code:
             refused.append(example)
             log.append(out)
         kinds |= set(run(["kubectl", "get", "deployments", "--namespace", name, "--output", "jsonpath={.items[*].metadata.name}"])[1].replace(name, "").split())
         run(["helm", "uninstall", name, "--namespace", name])
-    data = {"refused": refused, "deployments": sorted(kinds)}
+    data = {"refused": refused, "deployments": sorted(kinds), "services_by_managed_by": labels}
+    print("Services found by the label app.kubernetes.io/managed-by:", json.dumps(labels), flush=True)
     if refused:
         return False, f"`helm upgrade` from main is refused with {len(refused)} of {len(EXAMPLES)} examples", data, tail("\n".join(log), 40)
     return True, f"`helm upgrade` from main works with {len(EXAMPLES)} examples", data, ""

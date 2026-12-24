@@ -1,2 +1,2 @@
-# The 69 that go together once more as one: every check on the final set. And 1040 in the project's own installation
-@fits:lint,router,helm,operator 1040+1223+line:full,python
+# Which spelling of the managed-by label finds the installed Services; and 1106
+0:upgrade 1216:upgrade 1106:lint,router 1106+1223+line:full
