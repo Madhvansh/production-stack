@@ -220,10 +220,10 @@ def own_tests(tree, entry, main, data):
     files = [f for f in without_the_change(tree, main, lambda n: n.startswith("src/tests/")) if re.search(r"(^|/)test_[^/]*\.py$", f)]
     if not files:
         return "; no tests of its own"
-    _, old = run([str(tree / ".venv/bin/python"), "-m", "pytest", "-q", f"--junitxml={TEMP}/old.xml", *files], cwd=tree)
+    _, old = run([str(tree / ".venv/bin/python"), "-m", "pytest", "-q", f"--junitxml={TEMP}/old.xml", *files], cwd=tree, minutes=4)
     before, broken = tests(TEMP / "old.xml")
     data["without_the_change"] = {"files": files, "counts": before, "failing": broken, "tail": tail(old, 12)}
-    return f"; its test files without the change: {before['failed']} fail, {before['passed']} pass" if before else "; its test files don't start without the change"
+    return f"; its test files without the change: {before['failed']} fail, {before['passed']} pass" if before else "; its test files don't finish in 4 minutes without the change"
 
 
 def python(tree, entry, main):

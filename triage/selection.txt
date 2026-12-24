@@ -1,2 +1,2 @@
-# Which spelling of the managed-by label finds the installed Services; and 1106
-0:upgrade 1216:upgrade 1106:lint,router 1106+1223+line:full
+# The repair of the installation with the exact lines of its pull request, alone and with 1223
+1223+line:full,lint line:full,lint
