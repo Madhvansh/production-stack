@@ -1,2 +1,2 @@
-# 1106 after its update
-1106+1223+line:full 1106:lint,router
+# The group again, with 1106 after its update. It only touches the router
+@fits+1223+line:full @fits:lint,router
