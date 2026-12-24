@@ -162,10 +162,10 @@ def plan():
 
 
 def tests(path):
-    """Reads a JUnit file. Returns (counts, names of the tests that did not pass)."""
+    """Reads a JUnit file. Returns (counts, names of the tests that did not pass). Skipped tests are named in the counts."""
     if not path.exists():
         return None, []
-    counts, bad = {"passed": 0, "failed": 0, "skipped": 0}, []
+    counts, bad = {"passed": 0, "failed": 0, "skipped": 0, "skipped_tests": []}, []
     for case in ET.parse(path).getroot().iter("testcase"):
         kinds = {child.tag for child in case}
         if kinds & {"failure", "error"}:
@@ -173,6 +173,7 @@ def tests(path):
             bad.append(f"{case.get('classname')}::{case.get('name')}")
         elif "skipped" in kinds:
             counts["skipped"] += 1
+            counts["skipped_tests"].append(f"{case.get('classname')}::{case.get('name')}")
         else:
             counts["passed"] += 1
     return counts, bad
@@ -212,6 +213,19 @@ def install(tree):
     return a or b, out + more
 
 
+def own_tests(tree, entry, main, data):
+    """Runs the test files of the pull request once more without the rest of it, to see that they fail."""
+    if not entry["heads"]:
+        return ""
+    files = [f for f in without_the_change(tree, main, lambda n: n.startswith("src/tests/")) if re.search(r"(^|/)test_[^/]*\.py$", f)]
+    if not files:
+        return "; no tests of its own"
+    _, old = run([str(tree / ".venv/bin/python"), "-m", "pytest", "-q", f"--junitxml={TEMP}/old.xml", *files], cwd=tree)
+    before, broken = tests(TEMP / "old.xml")
+    data["without_the_change"] = {"files": files, "counts": before, "failing": broken, "tail": tail(old, 12)}
+    return f"; its test files without the change: {before['failed']} fail, {before['passed']} pass" if before else "; its test files don't start without the change"
+
+
 def python(tree, entry, main):
     # The project installs the router with all extras (vLLM, LMCache, CUDA). The tests don't need them:
     # on main both ways run the same tests.
@@ -225,15 +239,7 @@ def python(tree, entry, main):
         return False, "the tests don't start", {}, tail(out)
     data = {"all": counts, "failing": bad}
     text = f"{counts['passed']} passed" + (f", {counts['failed']} failed" if bad else "") + (f", {counts['skipped']} skipped" if counts["skipped"] else "")
-    if entry["heads"]:
-        files = [f for f in without_the_change(tree, main, lambda n: n.startswith("src/tests/")) if re.search(r"(^|/)test_[^/]*\.py$", f)]
-        if files:
-            _, old = run([*pytest, f"--junitxml={TEMP}/old.xml", *files], cwd=tree)
-            before, broken = tests(TEMP / "old.xml")
-            data["without_the_change"] = {"files": files, "counts": before, "failing": broken, "tail": tail(old, 12)}
-            text += f"; its test files without the change: {before['failed']} fail, {before['passed']} pass" if before else "; its test files don't start without the change"
-        else:
-            text += "; no tests of its own"
+    text += own_tests(tree, entry, main, data)
     return code == 0, text, data, "" if code == 0 else tail(out, 70)
 
 
@@ -249,7 +255,10 @@ def full(tree, entry, main):
     counts, bad = tests(TEMP / "full.xml")
     if counts is None:
         return False, "the tests don't start", {}, tail(out, 60)
-    return code == 0, f"{packages} packages on {version}; {counts['passed']} passed, {counts['failed']} failed, {counts['skipped']} skipped", {"all": counts, "failing": bad}, "" if code == 0 else tail(out, 70)
+    data = {"all": counts, "failing": bad}
+    text = f"{packages} packages on {version}; {counts['passed']} passed, {counts['failed']} failed, {counts['skipped']} skipped"
+    text += own_tests(tree, entry, main, data)
+    return code == 0, text, data, "" if code == 0 else tail(out, 70)
 
 
 def router(tree, entry, main):

@@ -1,6 +1,10 @@
-# main alone, and the one line without #1223
-0:python,router
-line:full
-1223+line:python
-# the ten most useful ones that look ready
-1092:python,router 1101:python,router 1122:python,router 1243:python,router 1177:python,router 1167:python,router 1146:python,router 1153:python,router 1261:python,router 1029
+# the other pull requests that look ready
+1004 1040 1043 1048 1051 1053 1062 1064 1068 1075 1090 1094 1095 1109 1117 1120
+1126 1127 1132 1137 1138 1147 1148 1149 1150 1151 1154 1155 1156 1162 1164 1166
+1169 1170 1178 1183 1184 1187 1189 1191 1197 1198 1204 1206 1207 1209 1215 1216
+1218 1219 1224 1226 1228 1229 1230 1234 1235 1239 1244 1245 1246 1248 1252 1253
+1254 1255 1257 1260 1262 1263 1265 1269 1270 1272 1273 1274 1275 1276 1277
+# all that can be merged one after another without a conflict, plus the repair of the installation
+@together @together+1223+line:full
+# its own test needs the full installation
+1167+1223+line:full
