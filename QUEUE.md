@@ -1,11 +1,11 @@
 # The open pull requests of production-stack, sorted
 
-24 December 2026, all 213, compared with `main` at 405a2fa7.
+24 December 2026, all 214, compared with `main` at 405a2fa7.
 
 | Group | Number |
 |---|---|
-| Looks ready, tested in [RESULTS.md](RESULTS.md) | 89 |
-| [Needs a small change](#needs-a-small-change) | 20 |
+| Looks ready, tested in [RESULTS.md](RESULTS.md) | 91 |
+| [Needs a small change](#needs-a-small-change) | 19 |
 | [There is another one for the same thing](#several-for-the-same-thing) | 13 |
 | [Already on main](#already-on-main) | 24 |
 | [Needs a maintainer's decision](#needs-a-maintainers-decision) | 38 |
@@ -30,7 +30,6 @@ Claude, an AI assistant, sorted them by reading the changes. It can be wrong: if
 | [1063](https://github.com/vllm-project/production-stack/pull/1063) | fix: Add OpenAPI request body schema to all POST routes for Swagger UI | Conflicts with `main`. |
 | [1085](https://github.com/vllm-project/production-stack/pull/1085) | [CI/Build] Use mock backends for static-discovery e2e (part of #531) | Conflicts with `main`. |
 | [1093](https://github.com/vllm-project/production-stack/pull/1093) | [Bugfix][Router] follow the batch module through the rename that moved it | Conflicts with `main`. A code owner approved it in September. |
-| [1106](https://github.com/vllm-project/production-stack/pull/1106) | [Router][Feat] Add /reset_prefix_cache router passthrough | A file with personal notes, and black for one test file: [review](https://github.com/vllm-project/production-stack/pull/1106#pullrequestreview-6492775519). The change an owner asked for is made. |
 | [1123](https://github.com/vllm-project/production-stack/pull/1123) | [Bugfix][Router] Orchestrated P/D router: route models without P/D pods normally | One word: [review](https://github.com/vllm-project/production-stack/pull/1123#pullrequestreview-6492765113). |
 | [1172](https://github.com/vllm-project/production-stack/pull/1172) | Fix(operator): resolve infinite reconcile loop | It ends an endless loop in the operator. One remark: only the wanted resources are compared, so a limit that is removed from the custom resource stays on the Deployment. |
 | [1176](https://github.com/vllm-project/production-stack/pull/1176) | [Bugfix][Router] Preserve fractional engine stats intervals | The sign-off check fails, because the sign-off has another mail address than the commits. |
