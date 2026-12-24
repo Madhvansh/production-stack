@@ -1,2 +1,2 @@
-# The group again, with 1200 after its update. It only touches the chart
-@fits:lint,helm,upgrade
+# 1276 after its author made the test work with pytest 8
+1276+1223+line:full 1276:lint,router
