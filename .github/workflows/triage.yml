@@ -1,0 +1,71 @@
+name: Triage
+run-name: ${{ github.event.head_commit.message }}
+
+# Runs the project's own checks on open pull requests, each merged into today's main.
+# triage/selection.txt names them. The code comes from many people, so this workflow
+# has no secrets, a read-only token and no shared cache, and it pushes nothing.
+
+on:
+  push:
+    branches: [triage]
+    paths: [triage/selection.txt]
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      jobs: ${{ steps.plan.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - id: plan
+        run: python3 -I triage/run.py plan
+      - uses: actions/upload-artifact@v7
+        with:
+          name: plan
+          path: results.json
+
+  check:
+    name: ${{ matrix.job.name }}
+    needs: plan
+    if: needs.plan.outputs.jobs != '[]'
+    runs-on: ${{ matrix.job.runner }}
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # The version of the project's ci.yml. For "full" the Python version is the one that ci.yml asks for, if any.
+      - name: Install uv
+        if: contains(fromJSON('["lint", "python", "router", "full"]'), matrix.job.check)
+        uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5.4.2
+        with:
+          python-version: ${{ matrix.job.python }}
+          enable-cache: false
+
+      - name: Install Helm
+        if: matrix.job.check == 'helm'
+        uses: azure/setup-helm@fe7b79cd5ee1e45176fcad797de68ecaf3ca4814 # v4.2.0
+        with:
+          version: v3.22.0
+
+      - name: Check
+        env:
+          JOB: ${{ toJSON(matrix.job) }}
+        run: python3 -I triage/run.py check
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: result-${{ matrix.job.id }}
+          path: results.json

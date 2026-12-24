@@ -1,0 +1,10 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index f8f8ef0..f2b4bb7 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -78,4 +78,4 @@ test = [
+ 
+ [tool.uv]
+ # vllm/lmcache only ship Linux CUDA wheels; s390x has a protobuf conflict between them
+-environments = ["sys_platform == 'linux' and platform_machine != 's390x'"]
++environments = ["sys_platform == 'linux' and platform_machine != 's390x' and python_full_version < '3.15'"]

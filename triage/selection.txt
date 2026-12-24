@@ -1,0 +1,7 @@
+# main alone, and the installation as the project does it: main, #1223, #1223 with one more line
+0
+0:full
+1223:full
+1223+line:full,python,lint
+# the ten most useful ones that look ready
+1092 1101 1122 1243 1177 1167 1146 1153 1261 1029
