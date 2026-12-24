@@ -1,2 +1,2 @@
-# 1276 after its author made the test work with pytest 8
-1276+1223+line:full 1276:lint,router
+# The group again, with 1276 after its update. It only touches the router
+@fits+1223+line:full @fits:lint,router
