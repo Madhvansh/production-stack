@@ -4,8 +4,8 @@
 
 | Group | Number |
 |---|---|
-| Looks ready, tested in [RESULTS.md](RESULTS.md) | 89 |
-| [Needs a small change](#needs-a-small-change) | 20 |
+| Looks ready, tested in [RESULTS.md](RESULTS.md) | 88 |
+| [Needs a small change](#needs-a-small-change) | 21 |
 | [There is another one for the same thing](#several-for-the-same-thing) | 13 |
 | [Already on main](#already-on-main) | 24 |
 | [Needs a maintainer's decision](#needs-a-maintainers-decision) | 38 |
@@ -20,9 +20,9 @@ Claude, an AI assistant, sorted them by reading the changes. It can be wrong: if
 |---|---|---|
 | [937](https://github.com/vllm-project/production-stack/pull/937) | [Feat][Router] Support multiple API keys for multi-tenant authentication (#759) | Conflicts with `main`, and `values.schema.json` has to be generated again. An owner is waiting for both since July. |
 | [945](https://github.com/vllm-project/production-stack/pull/945) | [Bugfix][Router] service_discovery: add has_ever_seen_model to K8sServiceNameServiceDiscovery | It remembers the `model` label, which the chart fills with the short name, but a request asks for the served name. A model such as `meta-llama/…` would still get a 404. Read, not run. |
-| [983](https://github.com/vllm-project/production-stack/pull/983) | [Feat] Add timeouts to VLLM Router configuration | Only the generated `values.schema.json` is missing. An owner approved it on 29 July. |
+| [983](https://github.com/vllm-project/production-stack/pull/983) | [Feat] Add timeouts to VLLM Router configuration | Only the generated `values.schema.json` is missing. An owner approved it on 29 July: [review](https://github.com/vllm-project/production-stack/pull/983#pullrequestreview-6492772110). |
 | [986](https://github.com/vllm-project/production-stack/pull/986) | feat(helm/raySpec): allow customizing the Ray head node readiness probe (#742) | Conflicts with `main`. |
-| [1002](https://github.com/vllm-project/production-stack/pull/1002) | [Feat] add tolerations to router deployment in helm chart | A space at the end of a line, and `values.schema.json` has to be generated. Draft [1006](https://github.com/vllm-project/production-stack/pull/1006) has a chart test for the same change. |
+| [1002](https://github.com/vllm-project/production-stack/pull/1002) | [Feat] add tolerations to router deployment in helm chart | A space at the end of a line, and `values.schema.json` has to be generated. Draft [1006](https://github.com/vllm-project/production-stack/pull/1006) has a chart test for the same change: [review](https://github.com/vllm-project/production-stack/pull/1002#pullrequestreview-6492774186). |
 | [1042](https://github.com/vllm-project/production-stack/pull/1042) | [Doc] Clarify prefix-aware and KV-cache-aware routing differences | One of its two commits isn't signed off. |
 | [1045](https://github.com/vllm-project/production-stack/pull/1045) | [Router][Bugfix] KV-aware routing: tokenize chat-completions bodies through the chat template | Conflicts with `main`. |
 | [1060](https://github.com/vllm-project/production-stack/pull/1060) | [CI/Build][Router] Enable lmcache 0.5.4 for the kvaware router stack | Conflicts with `main`, which already has LMCache 0.5.6. The image for KV-aware routing and tutorial 17 still name old versions. |
@@ -30,13 +30,14 @@ Claude, an AI assistant, sorted them by reading the changes. It can be wrong: if
 | [1063](https://github.com/vllm-project/production-stack/pull/1063) | fix: Add OpenAPI request body schema to all POST routes for Swagger UI | Conflicts with `main`. |
 | [1085](https://github.com/vllm-project/production-stack/pull/1085) | [CI/Build] Use mock backends for static-discovery e2e (part of #531) | Conflicts with `main`. |
 | [1093](https://github.com/vllm-project/production-stack/pull/1093) | [Bugfix][Router] follow the batch module through the rename that moved it | Conflicts with `main`. A code owner approved it in September. |
-| [1106](https://github.com/vllm-project/production-stack/pull/1106) | [Router][Feat] Add /reset_prefix_cache router passthrough | `learning-log.md`, a file with personal notes, is part of it. The change an owner asked for is made. |
-| [1123](https://github.com/vllm-project/production-stack/pull/1123) | [Bugfix][Router] Orchestrated P/D router: route models without P/D pods normally | One word: see [RESULTS.md](RESULTS.md). |
+| [1106](https://github.com/vllm-project/production-stack/pull/1106) | [Router][Feat] Add /reset_prefix_cache router passthrough | A file with personal notes, and black for one test file: [review](https://github.com/vllm-project/production-stack/pull/1106#pullrequestreview-6492775519). The change an owner asked for is made. |
+| [1123](https://github.com/vllm-project/production-stack/pull/1123) | [Bugfix][Router] Orchestrated P/D router: route models without P/D pods normally | One word: [review](https://github.com/vllm-project/production-stack/pull/1123#pullrequestreview-6492765113). |
 | [1172](https://github.com/vllm-project/production-stack/pull/1172) | Fix(operator): resolve infinite reconcile loop | It ends an endless loop in the operator. One remark: only the wanted resources are compared, so a limit that is removed from the custom resource stays on the Deployment. |
 | [1176](https://github.com/vllm-project/production-stack/pull/1176) | [Bugfix][Router] Preserve fractional engine stats intervals | The sign-off check fails, because the sign-off has another mail address than the commits. |
-| [1200](https://github.com/vllm-project/production-stack/pull/1200) | fix(helm): pin cache server image to v0.5.6 for lmcache_server | Only the generated `values.schema.json` is missing. |
+| [1200](https://github.com/vllm-project/production-stack/pull/1200) | fix(helm): pin cache server image to v0.5.6 for lmcache_server | Only the generated `values.schema.json` is missing: [review](https://github.com/vllm-project/production-stack/pull/1200#pullrequestreview-6492772903). |
+| [1216](https://github.com/vllm-project/production-stack/pull/1216) | [Doc][Bugfix] Fix the horizontal autoscaling tutorial setup | `observability/kube-prom-stack.yaml` would find no service of an installed release: [review](https://github.com/vllm-project/production-stack/pull/1216#pullrequestreview-6492771054). The rest corrects the autoscaling tutorial. |
 | [1223](https://github.com/vllm-project/production-stack/pull/1223) | [CI] Pin CI Python to 3.12 to unblock Python Tests | Right, and needed first. The Python tests also need one line in `pyproject.toml`: see [RESULTS.md](RESULTS.md). |
-| [1264](https://github.com/vllm-project/production-stack/pull/1264) | Capitalize Helm label | It would break `helm upgrade`: see [RESULTS.md](RESULTS.md). |
+| [1264](https://github.com/vllm-project/production-stack/pull/1264) | Capitalize Helm label | It would break `helm upgrade`. A variant works: [review](https://github.com/vllm-project/production-stack/pull/1264#pullrequestreview-6492765921). |
 | [1271](https://github.com/vllm-project/production-stack/pull/1271) | [Bugfix][Router] Recheck KV placement and refresh endpoint load on failover | A question to the author: with the default of 0 reroute attempts, a stale choice uses up the only attempt, and the client gets a 503 although other replicas could serve. |
 
 ## Several for the same thing
