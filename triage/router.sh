@@ -6,7 +6,7 @@ cd "$1" || exit 1
 temp=$2
 export PYTHONUNBUFFERED=1
 source .venv/bin/activate
-uv pip install --quiet openai || exit 1
+uv pip install --quiet --python .venv/bin/python openai || exit 1
 package="$temp/stand-in/vllm/entrypoints/openai/chat_completion"
 mkdir -p "$package"
 cat > "$package/protocol.py" <<'PYTHON'

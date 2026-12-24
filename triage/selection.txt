@@ -1,7 +1,6 @@
-# main alone, and the installation as the project does it: main, #1223, #1223 with one more line
-0
-0:full
-1223:full
-1223+line:full,python,lint
+# main alone, and the one line without #1223
+0:python,router
+line:full
+1223+line:python
 # the ten most useful ones that look ready
-1092 1101 1122 1243 1177 1167 1146 1153 1261 1029
+1092:python,router 1101:python,router 1122:python,router 1243:python,router 1177:python,router 1167:python,router 1146:python,router 1153:python,router 1261:python,router 1029

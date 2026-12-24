@@ -1,5 +1,4 @@
 name: Triage
-run-name: ${{ github.event.head_commit.message }}
 
 # Runs the project's own checks on open pull requests, each merged into today's main.
 # triage/selection.txt names them. The code comes from many people, so this workflow

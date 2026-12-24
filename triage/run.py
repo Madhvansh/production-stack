@@ -207,7 +207,8 @@ def lint(tree, entry, main):
 
 def install(tree):
     a, out = run(["uv", "venv", "--quiet", "--python", "3.12"], cwd=tree)
-    b, more = run(["uv", "pip", "install", "--quiet", "--editable", ".", "--group", "test", "httpx>=0.28.1"], cwd=tree)
+    # setup-uv leaves an environment of its own switched on, so name the right one.
+    b, more = run(["uv", "pip", "install", "--quiet", "--python", ".venv/bin/python", "--editable", ".", "--group", "test", "httpx>=0.28.1"], cwd=tree)
     return a or b, out + more
 
 
