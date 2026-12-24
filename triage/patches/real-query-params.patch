@@ -1,0 +1,21 @@
+diff --git a/src/tests/test_reset_prefix_cache.py b/src/tests/test_reset_prefix_cache.py
+index 2687598..35256df 100644
+--- a/src/tests/test_reset_prefix_cache.py
++++ b/src/tests/test_reset_prefix_cache.py
+@@ -13,6 +13,7 @@ import json
+ from unittest.mock import AsyncMock, MagicMock, patch
+ 
+ import pytest
++from starlette.datastructures import QueryParams
+ 
+ from vllm_router.services.request_service.request import route_sleep_wakeup_request
+ from vllm_router.utils import SingletonABCMeta
+@@ -35,7 +36,7 @@ def cleanup_singletons():
+ def _build_request(query_params, body=b""):
+     request = MagicMock()
+     request.headers = {}
+-    request.query_params = query_params
++    request.query_params = QueryParams(query_params)
+     request.body = AsyncMock(return_value=body)
+     return request
+ 

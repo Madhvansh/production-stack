@@ -1,2 +1,6 @@
-# The group again, with 1106 after its update. It only touches the router
-@fits+1223+line:full @fits:lint,router
+# 1106 next to 1189, as it is and with a real QueryParams in its test; the new 1279; the group again
+1106+1189+1223+line:full
+1106+1189+1223+line+real-query-params:full
+1279:lint
+@fits+1223+line:full
+@fits:lint
