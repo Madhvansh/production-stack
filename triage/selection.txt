@@ -1,2 +1,2 @@
-# The repair of the installation with the exact lines of its pull request, alone and with 1223
-1223+line:full,lint line:full,lint
+# The pull requests that go together, without 1216, which needs a change
+@fits:lint,router,helm,operator,upgrade @fits+1223+line:full
