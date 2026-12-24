@@ -1,2 +1,2 @@
-# A variant of 1264 that writes Helm in the metadata of each object and leaves the selectors as they are
-1264+keep-the-selectors:helm,upgrade
+# The 69 that go together once more as one: every check on the final set. And 1040 in the project's own installation
+@fits:lint,router,helm,operator 1040+1223+line:full,python
