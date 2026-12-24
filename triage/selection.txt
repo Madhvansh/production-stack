@@ -1,2 +1,2 @@
-# 1276 with one more line in its test, in the project's own installation
-1276+let-caplog-see-it+1223+line:full
+# A variant of 1264 that writes Helm in the metadata of each object and leaves the selectors as they are
+1264+keep-the-selectors:helm,upgrade

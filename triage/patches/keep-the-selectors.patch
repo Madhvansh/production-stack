@@ -1,0 +1,211 @@
+diff --git a/helm/templates/_helpers.tpl b/helm/templates/_helpers.tpl
+index 25a6fd6..c95e4d4 100644
+--- a/helm/templates/_helpers.tpl
++++ b/helm/templates/_helpers.tpl
+@@ -262,7 +262,7 @@ lm://{{ .service_name }}:{{ .port }}
+ app.kubernetes.io/instance: {{ .releaseName }}
+ app.kubernetes.io/component: serving-engine
+ app.kubernetes.io/part-of: {{ .chartName }}
+-app.kubernetes.io/managed-by: Helm
++app.kubernetes.io/managed-by: {{ .managedBy | default "helm" }}
+ {{- end -}}
+ 
+ {{/*
+@@ -283,7 +283,7 @@ app.kubernetes.io/name: router
+ app.kubernetes.io/instance: {{ .releaseName }}
+ app.kubernetes.io/component: router
+ app.kubernetes.io/part-of: {{ .chartName }}
+-app.kubernetes.io/managed-by: Helm
++app.kubernetes.io/managed-by: {{ .managedBy | default "helm" }}
+ {{- end -}}
+ 
+ {{/*
+@@ -295,5 +295,5 @@ app.kubernetes.io/name: cache-server
+ app.kubernetes.io/instance: {{ .releaseName }}
+ app.kubernetes.io/component: cache-server
+ app.kubernetes.io/part-of: {{ .chartName }}
+-app.kubernetes.io/managed-by: Helm
++app.kubernetes.io/managed-by: {{ .managedBy | default "helm" }}
+ {{- end -}}
+diff --git a/helm/templates/deployment-cache-server.yaml b/helm/templates/deployment-cache-server.yaml
+index 36df8cf..fd138bd 100644
+--- a/helm/templates/deployment-cache-server.yaml
++++ b/helm/templates/deployment-cache-server.yaml
+@@ -5,7 +5,7 @@ metadata:
+   name: "{{ .Release.Name }}-deployment-cache-server"
+   namespace: {{ .Release.Namespace }}
+   labels:
+-  {{- include "chart.cacheserverStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name) | nindent 4 }}
++  {{- include "chart.cacheserverStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+   {{- include "chart.cacheserverLabels" . | nindent 4 }}
+   {{- with .Values.cacheserverSpec.annotations }}
+   annotations:
+diff --git a/helm/templates/deployment-router.yaml b/helm/templates/deployment-router.yaml
+index ab979df..afe6c2c 100644
+--- a/helm/templates/deployment-router.yaml
++++ b/helm/templates/deployment-router.yaml
+@@ -5,7 +5,7 @@ metadata:
+   name: "{{ .Release.Name }}-deployment-router"
+   namespace: {{ .Release.Namespace }}
+   labels:
+-  {{- include "chart.routerStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name) | nindent 4 }}
++  {{- include "chart.routerStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+   {{- include "chart.routerLabels" . | nindent 4 }}
+ spec:
+ {{- if not .Values.routerSpec.autoscaling.enabled }}
+diff --git a/helm/templates/deployment-vllm-multi.yaml b/helm/templates/deployment-vllm-multi.yaml
+index 62f163a..1800242 100644
+--- a/helm/templates/deployment-vllm-multi.yaml
++++ b/helm/templates/deployment-vllm-multi.yaml
+@@ -24,7 +24,7 @@ metadata:
+   labels:
+     model: {{ $modelSpec.name }}
+     helm-release-name: {{ .Release.Name }}
+-  {{- include "chart.engineStandardLabels" (dict "releaseName" .Release.Name "modelName" $modelSpec.name "chartName" .Chart.Name) | nindent 4 }}
++  {{- include "chart.engineStandardLabels" (dict "releaseName" .Release.Name "modelName" $modelSpec.name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+   {{- include "chart.engineLabels" . | nindent 4 }}
+   {{- with $modelSpec.labels }}
+     {{- toYaml . | nindent 4 }}
+diff --git a/helm/templates/scaledobject-vllm.yaml b/helm/templates/scaledobject-vllm.yaml
+index 0a48a3d..cb665c2 100644
+--- a/helm/templates/scaledobject-vllm.yaml
++++ b/helm/templates/scaledobject-vllm.yaml
+@@ -12,7 +12,7 @@ metadata:
+   labels:
+     model: {{ $modelSpec.name }}
+     helm-release-name: {{ .Release.Name }}
+-  {{- include "chart.engineStandardLabels" (dict "releaseName" .Release.Name "modelName" $modelSpec.name "chartName" .Chart.Name) | nindent 4 }}
++  {{- include "chart.engineStandardLabels" (dict "releaseName" .Release.Name "modelName" $modelSpec.name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+   {{- include "chart.engineLabels" . | nindent 4 }}
+ spec:
+   scaleTargetRef:
+diff --git a/helm/templates/service-cache-server.yaml b/helm/templates/service-cache-server.yaml
+index 61b682b..93e4979 100644
+--- a/helm/templates/service-cache-server.yaml
++++ b/helm/templates/service-cache-server.yaml
+@@ -5,7 +5,7 @@ metadata:
+   name: "{{ .Release.Name }}-cache-server-service"
+   namespace: {{ .Release.Namespace }}
+   labels:
+-  {{- include "chart.cacheserverStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name) | nindent 4 }}
++  {{- include "chart.cacheserverStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+   {{- include "chart.cacheserverLabels" . | nindent 4 }}
+   {{- with .Values.cacheserverSpec.serviceAnnotations }}
+   annotations:
+diff --git a/helm/templates/service-router.yaml b/helm/templates/service-router.yaml
+index 2d8674e..d6eeb6a 100644
+--- a/helm/templates/service-router.yaml
++++ b/helm/templates/service-router.yaml
+@@ -8,7 +8,7 @@ metadata:
+   annotations: {{- toYaml .Values.routerSpec.serviceAnnotations | nindent 4 }}
+   {{- end }}
+   labels:
+-  {{- include "chart.routerStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name) | nindent 4 }}
++  {{- include "chart.routerStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+   {{- include "chart.routerLabels" . | nindent 4 }}
+ spec:
+   type: {{ .Values.routerSpec.serviceType }}
+diff --git a/helm/templates/service-vllm.yaml b/helm/templates/service-vllm.yaml
+index d57330c..c72b6be 100644
+--- a/helm/templates/service-vllm.yaml
++++ b/helm/templates/service-vllm.yaml
+@@ -7,7 +7,7 @@ metadata:
+   name: "{{ $.Release.Name }}-{{ $modelSpec.name }}-engine-service"
+   namespace: {{ $.Release.Namespace }}
+   labels:
+-  {{- include "chart.engineStandardLabels" (dict "releaseName" $.Release.Name "modelName" $modelSpec.name "chartName" $.Chart.Name) | nindent 4 }}
++  {{- include "chart.engineStandardLabels" (dict "releaseName" $.Release.Name "modelName" $modelSpec.name "chartName" $.Chart.Name "managedBy" $.Release.Service) | nindent 4 }}
+   {{- include "chart.engineLabels" $ | nindent 4 }}
+   {{- with $modelSpec.serviceLabels }}
+     {{- toYaml . | nindent 4 }}
+diff --git a/helm/templates/servicemonitor-engine.yaml b/helm/templates/servicemonitor-engine.yaml
+index 304df0f..c47690a 100644
+--- a/helm/templates/servicemonitor-engine.yaml
++++ b/helm/templates/servicemonitor-engine.yaml
+@@ -5,7 +5,7 @@ metadata:
+   name: "{{ .Release.Name }}-engine-servicemonitor"
+   namespace: {{ .Release.Namespace }}
+   labels:
+-    {{- include "chart.engineCommonLabels" (dict "releaseName" $.Release.Name "chartName" $.Chart.Name) | nindent 4 }}
++    {{- include "chart.engineCommonLabels" (dict "releaseName" $.Release.Name "chartName" $.Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+     {{- include "chart.engineLabels" $ | nindent 4 }}
+     {{- with .Values.servingEngineSpec.serviceMonitor.additionalLabels }}
+     {{- toYaml . | nindent 4 }}
+diff --git a/helm/templates/servicemonitor-router.yaml b/helm/templates/servicemonitor-router.yaml
+index 1352265..ec04fc9 100644
+--- a/helm/templates/servicemonitor-router.yaml
++++ b/helm/templates/servicemonitor-router.yaml
+@@ -5,7 +5,7 @@ metadata:
+   name: "{{ .Release.Name }}-router-servicemonitor"
+   namespace: {{ .Release.Namespace }}
+   labels:
+-    {{- include "chart.routerStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name) | nindent 4 }}
++    {{- include "chart.routerStandardLabels" (dict "releaseName" .Release.Name "chartName" .Chart.Name "managedBy" .Release.Service) | nindent 4 }}
+     {{- include "chart.routerLabels" . | nindent 4 }}
+     {{- with .Values.routerSpec.serviceMonitor.additionalLabels }}
+     {{- toYaml . | nindent 4 }}
+diff --git a/helm/tests/cacheserver_test.yaml b/helm/tests/cacheserver_test.yaml
+index bdab091..7ffdd04 100644
+--- a/helm/tests/cacheserver_test.yaml
++++ b/helm/tests/cacheserver_test.yaml
+@@ -75,7 +75,7 @@ tests:
+           app.kubernetes.io/instance: vllm
+           app.kubernetes.io/component: cache-server
+           app.kubernetes.io/part-of: vllm-stack
+-          app.kubernetes.io/managed-by: helm
++          app.kubernetes.io/managed-by: Helm
+           label-key: label-value
+     - equal:
+         path: metadata.annotations
+diff --git a/helm/tests/deployment-router_test.yaml b/helm/tests/deployment-router_test.yaml
+index 88dc57d..7e8757f 100644
+--- a/helm/tests/deployment-router_test.yaml
++++ b/helm/tests/deployment-router_test.yaml
+@@ -47,7 +47,7 @@ tests:
+           app.kubernetes.io/instance: vllm
+           app.kubernetes.io/component: router
+           app.kubernetes.io/part-of: vllm-stack
+-          app.kubernetes.io/managed-by: helm
++          app.kubernetes.io/managed-by: Helm
+           environment: router
+           release: router
+     - equal:
+diff --git a/helm/tests/deployment-vllm-multi_test.yaml b/helm/tests/deployment-vllm-multi_test.yaml
+index a0e3210..b111911 100644
+--- a/helm/tests/deployment-vllm-multi_test.yaml
++++ b/helm/tests/deployment-vllm-multi_test.yaml
+@@ -74,7 +74,7 @@ tests:
+           app.kubernetes.io/component: serving-engine
+           app.kubernetes.io/part-of: vllm-stack
+           custom-label: custom-value
+-          app.kubernetes.io/managed-by: helm
++          app.kubernetes.io/managed-by: Helm
+           environment: test
+           release: test
+     - documentIndex: 0
+diff --git a/helm/tests/servicemonitor-engine_test.yaml b/helm/tests/servicemonitor-engine_test.yaml
+index dc38798..f625327 100644
+--- a/helm/tests/servicemonitor-engine_test.yaml
++++ b/helm/tests/servicemonitor-engine_test.yaml
+@@ -51,7 +51,7 @@ tests:
+           app.kubernetes.io/instance: vllm
+           app.kubernetes.io/component: serving-engine
+           app.kubernetes.io/part-of: vllm-stack
+-          app.kubernetes.io/managed-by: helm
++          app.kubernetes.io/managed-by: Helm
+           environment: test
+           release: test
+           label1: value1
+diff --git a/helm/tests/servicemonitor-router_test.yaml b/helm/tests/servicemonitor-router_test.yaml
+index dddbab0..fa849c6 100644
+--- a/helm/tests/servicemonitor-router_test.yaml
++++ b/helm/tests/servicemonitor-router_test.yaml
+@@ -52,7 +52,7 @@ tests:
+           app.kubernetes.io/instance: vllm
+           app.kubernetes.io/component: router
+           app.kubernetes.io/part-of: vllm-stack
+-          app.kubernetes.io/managed-by: helm
++          app.kubernetes.io/managed-by: Helm
+           environment: router
+           release: router
+           label1: value1
