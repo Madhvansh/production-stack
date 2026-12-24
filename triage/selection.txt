@@ -1,8 +1,2 @@
-# does an installed release survive the upgrade? main alone, then every one that changes the chart
-0:upgrade
-1029:upgrade  1048:upgrade  1068:upgrade  1147:upgrade  1149:upgrade  1151:upgrade  1155:upgrade  1166:upgrade  1228:upgrade  1239:upgrade  1244:upgrade  1246:upgrade  1255:upgrade  1257:upgrade  1269:upgrade  1277:upgrade
-@fits:upgrade
-# four that change the chart and need a small change
-983:helm,upgrade  1002:helm,upgrade,lint  1200:helm,upgrade  1264:helm,upgrade
-# 1123 with its own test, but the router made by the real start-up function; then with the one-word repair
-1123:python  1123+start-the-real-way:python  1123+start-the-real-way+assign-first:python
+# 1276 with one more line in its test, in the project's own installation
+1276+let-caplog-see-it+1223+line:full
