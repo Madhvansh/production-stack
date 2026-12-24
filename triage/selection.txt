@@ -1,14 +1,8 @@
-# the two commands of the project's ci.yml, for every one that changes Python code (with the repair of the installation)
-1004+1223+line:full  1043+1223+line:full  1051+1223+line:full  1053+1223+line:full  1064+1223+line:full  1075+1223+line:full
-1092+1223+line:full  1094+1223+line:full  1095+1223+line:full  1101+1223+line:full  1117+1223+line:full  1120+1223+line:full
-1122+1223+line:full  1126+1223+line:full  1127+1223+line:full  1132+1223+line:full  1137+1223+line:full  1138+1223+line:full
-1146+1223+line:full  1151+1223+line:full  1153+1223+line:full  1154+1223+line:full  1156+1223+line:full  1162+1223+line:full
-1164+1223+line:full  1169+1223+line:full  1170+1223+line:full  1177+1223+line:full  1178+1223+line:full  1183+1223+line:full
-1184+1223+line:full  1187+1223+line:full  1189+1223+line:full  1191+1223+line:full  1197+1223+line:full  1198+1223+line:full
-1204+1223+line:full  1206+1223+line:full  1207+1223+line:full  1209+1223+line:full  1215+1223+line:full  1218+1223+line:full
-1219+1223+line:full  1224+1223+line:full  1226+1223+line:full  1229+1223+line:full  1230+1223+line:full  1234+1223+line:full
-1235+1223+line:full  1243+1223+line:full  1245+1223+line:full  1248+1223+line:full  1252+1223+line:full  1253+1223+line:full
-1254+1223+line:full  1261+1223+line:full  1262+1223+line:full  1263+1223+line:full  1270+1223+line:full  1272+1223+line:full
-1273+1223+line:full  1274+1223+line:full  1275+1223+line:full  1276+1223+line:full
-# and all that fit together
-@fits+1223+line:full
+# does an installed release survive the upgrade? main alone, then every one that changes the chart
+0:upgrade
+1029:upgrade  1048:upgrade  1068:upgrade  1147:upgrade  1149:upgrade  1151:upgrade  1155:upgrade  1166:upgrade  1228:upgrade  1239:upgrade  1244:upgrade  1246:upgrade  1255:upgrade  1257:upgrade  1269:upgrade  1277:upgrade
+@fits:upgrade
+# four that change the chart and need a small change
+983:helm,upgrade  1002:helm,upgrade,lint  1200:helm,upgrade  1264:helm,upgrade
+# 1123 with its own test, but the router made by the real start-up function; then with the one-word repair
+1123:python  1123+start-the-real-way:python  1123+start-the-real-way+assign-first:python

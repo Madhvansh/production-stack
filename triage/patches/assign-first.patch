@@ -1,0 +1,13 @@
+diff --git a/src/vllm_router/routers/routing_logic.py b/src/vllm_router/routers/routing_logic.py
+index 8e745c2..f88c8c2 100644
+--- a/src/vllm_router/routers/routing_logic.py
++++ b/src/vllm_router/routers/routing_logic.py
+@@ -1263,7 +1263,7 @@ def initialize_routing_logic(
+         )
+     elif routing_logic == RoutingLogic.DISAGGREGATED_PREFILL_ORCHESTRATED:
+         logger.info("Initializing disaggregated prefill orchestrated routing logic")
+-        return DisaggregatedPrefillOrchestratedRouter(
++        router = DisaggregatedPrefillOrchestratedRouter(
+             kwargs.get("prefill_model_labels"), kwargs.get("decode_model_labels")
+         )
+     elif routing_logic == RoutingLogic.PRIORITY:

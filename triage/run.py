@@ -9,7 +9,7 @@ An entry of selection.txt is one of
     1092+1101       several, merged one after another
     @ready          a named list from sets.json, merged one after another
     1223+line       with patches/line.patch on top
-    1223:full       only the named checks (lint, python, router, helm, operator, full)
+    1223:full       only the named checks (lint, python, router, helm, upgrade, operator, full)
 
 Only a clone in the runner's temporary folder is touched, and nothing is pushed.
 """
@@ -29,7 +29,7 @@ UPSTREAM = "https://github.com/vllm-project/production-stack.git"
 TEMP = pathlib.Path(os.environ.get("RUNNER_TEMP") or tempfile.mkdtemp())
 STACK = TEMP / "stack"
 RUFF = "ruff==0.15.19"  # the version of the project's pre-commit.yml
-CHECKS = ("lint", "python", "router", "helm", "operator", "full")
+CHECKS = ("lint", "python", "router", "helm", "upgrade", "operator", "full")
 WHO = {f"GIT_{a}_{b}": v for a in ("AUTHOR", "COMMITTER") for b, v in (("NAME", "triage"), ("EMAIL", "triage@localhost"))}
 
 
@@ -105,7 +105,7 @@ def needed(changed):
     if any(re.match(r"src/vllm_router/|pyproject\.toml$|uv\.lock$", f) for f in changed):
         checks.append("router")
     if any(f.startswith("helm/") for f in changed):
-        checks.append("helm")
+        checks += ["helm", "upgrade"]
     if any(f.startswith("operator/") for f in changed):
         checks.append("operator")
     return checks
@@ -136,7 +136,7 @@ def plan():
     for check in CHECKS:
         mine = [w for w in work if check in w["checks"]]
         # Formatting and chart checks run no code of the pull requests, so several can share a machine.
-        size = {"lint": 12, "helm": 20}.get(check, 1)
+        size = {"lint": 12, "helm": 20, "upgrade": 24}.get(check, 1)
         for i in range(0, len(mine), size):
             part = mine[i:i + size]
             name = f"{part[0]['entry']} {check}" if len(part) == 1 else f"{check}, {len(part)} entries from {part[0]['entry']}"
@@ -302,6 +302,45 @@ def helm(tree, entry, main):
             data["without_the_change"] = {"files": files, "counts": before}
             notes.append(f"its test files without the change: {before['failed']} fail, {before['passed']} pass" if before else "its test files don't start without the change")
     return ok, "; ".join(notes), data, "" if ok else "\n".join([tail(lint_out, 15) if a else "", tail(unit, 60) if b else "", tail(made + stale[1], 60) if stale[0] or c else ""])
+
+
+# Three of the project's own examples: an engine with the router, one with LMCache and a volume, one with the cache server.
+EXAMPLES = ("01-minimal-example", "05-cpu-offloading", "06-shared-storage")
+WITHOUT = [x for name in ("kube-prometheus-stack", "prometheus-adapter", "k8s-aibom") for x in ("--set", f"{name}.enabled=false")]
+
+
+def upgrade(tree, entry, main):
+    """Installs main's chart in an empty cluster, then upgrades it to the merged one.
+
+    The nodes have no GPU, so the pods never start. What counts is whether Kubernetes accepts every object."""
+    base = TEMP / "base"
+    if not base.exists():
+        code, out = run(["kind", "create", "cluster", "--wait", "120s"], minutes=5)
+        assert not code, out
+        git("worktree", "add", "--quiet", "--detach", str(base), main)
+        code, out = run(["helm", "dependency", "build", "helm"], cwd=base)
+        assert not code, out
+    code, out = run(["helm", "dependency", "build", "helm"], cwd=tree)
+    if code:
+        return False, "the chart's dependencies can't be fetched", {}, tail(out)
+    refused, kinds, log = [], set(), []
+    for example in EXAMPLES:
+        name = f"{entry['entry'].replace('+', '-').replace('@', '')}-{example[:2]}".lower()
+        name = f"t{name}"
+        rest = ["helm", "--namespace", name, "--values", str(base / f"tutorials/assets/values-{example}.yaml"), *WITHOUT]
+        code, out = run(["helm", "install", name, *rest, "--create-namespace"], cwd=base)
+        if code:
+            return False, f"main's own chart can't be installed with values-{example}.yaml", {}, tail(out)
+        code, out = run(["helm", "upgrade", name, *rest], cwd=tree)
+        if code:
+            refused.append(example)
+            log.append(out)
+        kinds |= set(run(["kubectl", "get", "deployments", "--namespace", name, "--output", "jsonpath={.items[*].metadata.name}"])[1].replace(name, "").split())
+        run(["helm", "uninstall", name, "--namespace", name])
+    data = {"refused": refused, "deployments": sorted(kinds)}
+    if refused:
+        return False, f"`helm upgrade` from main is refused with {len(refused)} of {len(EXAMPLES)} examples", data, tail("\n".join(log), 40)
+    return True, f"`helm upgrade` from main works with {len(EXAMPLES)} examples", data, ""
 
 
 def operator(tree, entry, main):
