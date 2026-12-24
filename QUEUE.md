@@ -4,8 +4,8 @@
 
 | Group | Number |
 |---|---|
-| Looks ready, tested in [RESULTS.md](RESULTS.md) | 88 |
-| [Needs a small change](#needs-a-small-change) | 21 |
+| Looks ready, tested in [RESULTS.md](RESULTS.md) | 89 |
+| [Needs a small change](#needs-a-small-change) | 20 |
 | [There is another one for the same thing](#several-for-the-same-thing) | 13 |
 | [Already on main](#already-on-main) | 24 |
 | [Needs a maintainer's decision](#needs-a-maintainers-decision) | 38 |
@@ -34,7 +34,6 @@ Claude, an AI assistant, sorted them by reading the changes. It can be wrong: if
 | [1123](https://github.com/vllm-project/production-stack/pull/1123) | [Bugfix][Router] Orchestrated P/D router: route models without P/D pods normally | One word: [review](https://github.com/vllm-project/production-stack/pull/1123#pullrequestreview-6492765113). |
 | [1172](https://github.com/vllm-project/production-stack/pull/1172) | Fix(operator): resolve infinite reconcile loop | It ends an endless loop in the operator. One remark: only the wanted resources are compared, so a limit that is removed from the custom resource stays on the Deployment. |
 | [1176](https://github.com/vllm-project/production-stack/pull/1176) | [Bugfix][Router] Preserve fractional engine stats intervals | The sign-off check fails, because the sign-off has another mail address than the commits. |
-| [1200](https://github.com/vllm-project/production-stack/pull/1200) | fix(helm): pin cache server image to v0.5.6 for lmcache_server | Only the generated `values.schema.json` is missing: [review](https://github.com/vllm-project/production-stack/pull/1200#pullrequestreview-6492772903). |
 | [1216](https://github.com/vllm-project/production-stack/pull/1216) | [Doc][Bugfix] Fix the horizontal autoscaling tutorial setup | `observability/kube-prom-stack.yaml` would find no service of an installed release: [review](https://github.com/vllm-project/production-stack/pull/1216#pullrequestreview-6492771054). The rest corrects the autoscaling tutorial. |
 | [1223](https://github.com/vllm-project/production-stack/pull/1223) | [CI] Pin CI Python to 3.12 to unblock Python Tests | Right, and needed first. The Python tests also need one line in `pyproject.toml`: see [RESULTS.md](RESULTS.md). |
 | [1264](https://github.com/vllm-project/production-stack/pull/1264) | Capitalize Helm label | It would break `helm upgrade`. A variant works: [review](https://github.com/vllm-project/production-stack/pull/1264#pullrequestreview-6492765921). |
