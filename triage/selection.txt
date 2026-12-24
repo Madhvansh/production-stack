@@ -1,2 +1,2 @@
-# The pull requests that go together, without 1216, which needs a change
-@fits:lint,router,helm,operator,upgrade @fits+1223+line:full
+# 1200 after its author generated the schema file
+1200:lint,helm,upgrade
