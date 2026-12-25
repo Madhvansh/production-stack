@@ -1,5 +1,3 @@
-# 1223 has had its own limit for uv since 24 December: alone, and with the group, both without line.patch
-1223:full
-1223:lint
-@fits+1223:full
-@fits+1223:lint
+# 1216 after its update of 25 December: alone, and with the group. It only touches a values file and two tutorials
+1216:lint
+@fits+1216:lint
