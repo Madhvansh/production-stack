@@ -1,12 +1,12 @@
 # Test results for open pull requests of production-stack
 
-24 and 25 December 2026, `main` at 405a2fa7. Of the 214 open pull requests, 92 look ready. Each of them was merged into `main` here and went through the project's own checks. The others are sorted in [QUEUE.md](QUEUE.md).
+24 and 25 December 2026, `main` at 405a2fa7. Of the 214 open pull requests, 93 look ready. Each of them was merged into `main` here and went through the project's own checks. The others are sorted in [QUEUE.md](QUEUE.md).
 
 Claude, an AI assistant, read the changes, wrote this page and set up the runs. The runs are real and linked below. They don't replace a maintainer's review.
 
 ## In short
 
-- **All 92 pass every check that applies to them**, [1106](https://github.com/vllm-project/production-stack/pull/1106), [1200](https://github.com/vllm-project/production-stack/pull/1200), [1223](https://github.com/vllm-project/production-stack/pull/1223) and [1276](https://github.com/vllm-project/production-stack/pull/1276) after a small change that their authors made on 24 December.
+- **All 93 pass every check that applies to them**, [1106](https://github.com/vllm-project/production-stack/pull/1106), [1200](https://github.com/vllm-project/production-stack/pull/1200), [1216](https://github.com/vllm-project/production-stack/pull/1216), [1223](https://github.com/vllm-project/production-stack/pull/1223) and [1276](https://github.com/vllm-project/production-stack/pull/1276) after a small change that their authors made on 24 or 25 December.
 - **71 pull requests can go in together.** Merged one after another without a conflict, they pass as a whole: 551 Python tests, 166 chart tests, lint, a load test of the router, and a `helm upgrade` from `main`.
 - **With two real vLLM engines on a GPU** none of 11,177 requests under load failed, neither on `main` nor with the 71, and twelve faults that show on `main` were gone: [GPU.md](GPU.md).
 - **[1223](https://github.com/vllm-project/production-stack/pull/1223) should go in first.** `main` can't install the Python tests any more, see below.
@@ -45,19 +45,18 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 | [1261](https://github.com/vllm-project/production-stack/pull/1261) | Prefill/decode routing answered 200, whatever the decoder said. |
 | [1029](https://github.com/vllm-project/production-stack/pull/1029) | Engines could not register with LMCache, because the router's Service never opened the ports. |
 
-## Five that need a small change, with the proof
+## Four that need a small change, with the proof
 
 | Pull request | What the runs show | |
 |---|---|---|
 | [1123](https://github.com/vllm-project/production-stack/pull/1123) | In a running router, a request for a normal model would end in an AttributeError. One word cures it. | [review](https://github.com/vllm-project/production-stack/pull/1123#pullrequestreview-6492765113) |
 | [1264](https://github.com/vllm-project/production-stack/pull/1264) | `helm upgrade` is refused for existing releases. A tested variant that works is in [keep-the-selectors.patch](triage/patches/keep-the-selectors.patch). | [review](https://github.com/vllm-project/production-stack/pull/1264#pullrequestreview-6492765921) |
-| [1216](https://github.com/vllm-project/production-stack/pull/1216) | Prometheus would find no service of an installed release, because Helm writes `Helm` into that label and not `helm`. | [review](https://github.com/vllm-project/production-stack/pull/1216#pullrequestreview-6492771054) |
 | [983](https://github.com/vllm-project/production-stack/pull/983) | Only the generated `values.schema.json` is missing. A maintainer approved it in July. | [review](https://github.com/vllm-project/production-stack/pull/983#pullrequestreview-6492772110) |
 | [1002](https://github.com/vllm-project/production-stack/pull/1002) | The same, and a space at the end of a line. | [review](https://github.com/vllm-project/production-stack/pull/1002#pullrequestreview-6492774186) |
 
-[1106](https://github.com/vllm-project/production-stack/pull/1106) ([review](https://github.com/vllm-project/production-stack/pull/1106#pullrequestreview-6492775519)), [1200](https://github.com/vllm-project/production-stack/pull/1200) ([review](https://github.com/vllm-project/production-stack/pull/1200#pullrequestreview-6492772903)) and [1276](https://github.com/vllm-project/production-stack/pull/1276) ([review](https://github.com/vllm-project/production-stack/pull/1276#pullrequestreview-6492767202)) needed one, too. Their authors made it on the same day, and now all three pass everything.
+[1106](https://github.com/vllm-project/production-stack/pull/1106) ([review](https://github.com/vllm-project/production-stack/pull/1106#pullrequestreview-6492775519)), [1200](https://github.com/vllm-project/production-stack/pull/1200) ([review](https://github.com/vllm-project/production-stack/pull/1200#pullrequestreview-6492772903)), [1216](https://github.com/vllm-project/production-stack/pull/1216) ([review](https://github.com/vllm-project/production-stack/pull/1216#pullrequestreview-6492771054)) and [1276](https://github.com/vllm-project/production-stack/pull/1276) ([review](https://github.com/vllm-project/production-stack/pull/1276#pullrequestreview-6492767202)) needed one, too. Their authors made it within a day, and now all four pass everything.
 
-## All 92
+## All 93
 
 "Its tests without it" says how many tests of the pull request fail on `main` without its change. "Router" is 60 seconds of load on the router with four fake engines. "Chart" also covers `helm upgrade` of a release installed from `main`. Lint passes for all of them.
 
@@ -120,6 +119,7 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 | [1207](https://github.com/vllm-project/production-stack/pull/1207) | With a custom `--priority-field` vLLM never received the priority. | 285 pass | 2 fail | pass | – | yes |
 | [1209](https://github.com/vllm-project/production-stack/pull/1209) | Model aliases did not work with either P/D router. | 321 pass | 1 fail | pass | – | not with [1132](https://github.com/vllm-project/production-stack/pull/1132), [1137](https://github.com/vllm-project/production-stack/pull/1137), [1153](https://github.com/vllm-project/production-stack/pull/1153), [1219](https://github.com/vllm-project/production-stack/pull/1219) |
 | [1215](https://github.com/vllm-project/production-stack/pull/1215) | Without a prefill or decode pod the P/D router failed with an IndexError and a 500; it now answers 503 with a reason (issue [1214](https://github.com/vllm-project/production-stack/issues/1214)). | 286 pass | 2 fail | pass | – | yes |
+| [1216](https://github.com/vllm-project/production-stack/pull/1216) | The autoscaling tutorial forwarded to a missing Service and sent prompts that were too long, and Prometheus found no service of a chart that was applied without Helm. | – | – | – | – | yes |
 | [1218](https://github.com/vllm-project/production-stack/pull/1218) | Sleep mode was only found in the container's `command`, not in `args`, where the operator puts it. | 303 pass | 1 fail | pass | – | yes |
 | [1219](https://github.com/vllm-project/production-stack/pull/1219) | `GET /v1/audio/voices?model=...` was refused, because the router only looked for the model in the body. | 290 pass | 3 fail | pass | – | not with [1040](https://github.com/vllm-project/production-stack/pull/1040), [1153](https://github.com/vllm-project/production-stack/pull/1153), [1209](https://github.com/vllm-project/production-stack/pull/1209), [1224](https://github.com/vllm-project/production-stack/pull/1224), [1230](https://github.com/vllm-project/production-stack/pull/1230) |
 | [1223](https://github.com/vllm-project/production-stack/pull/1223) | The Python tests can't be installed on `main`: `sentencepiece` 0.2.0 has no package for Python 3.14, and uv also looks for a solution for 3.15, where there is none (issue [1139](https://github.com/vllm-project/production-stack/issues/1139)). | 283 pass | – | – | – | yes, before them |
@@ -198,5 +198,6 @@ The 71 that go together, in the order they were merged: [1004](https://github.co
 | [51619637508](https://github.com/Madhvansh/production-stack/actions/runs/51619637508) | [1279](https://github.com/vllm-project/production-stack/pull/1279), and all 71 together: Python tests, lint |
 | [51620228455](https://github.com/Madhvansh/production-stack/actions/runs/51620228455) | [1106](https://github.com/vllm-project/production-stack/pull/1106) with two changed lines in its tests, alone and next to [1189](https://github.com/vllm-project/production-stack/pull/1189) |
 | [not on GitHub](triage/by-hand/1223.json) | [1223](https://github.com/vllm-project/production-stack/pull/1223) as it is now, alone and with all 71: Python tests and lint, with the same script on a rented machine |
+| [not on GitHub](triage/by-hand/1216.json) | [1216](https://github.com/vllm-project/production-stack/pull/1216) as it is now, alone and with all 71: lint, on a rented machine. It only touches a values file and two tutorials |
 
 [README.md](README.md) says how the checks work. To repeat them for a new commit, change `triage/selection.txt` and push.
