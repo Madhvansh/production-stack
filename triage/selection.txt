@@ -1,3 +1,5 @@
-# 1106 with two changed lines in its test: alone, and next to 1189
-1106+1223+line+real-query-params:full
-1106+1189+1223+line+real-query-params:full
+# 1223 has its own limit for uv since 24 December: alone, and with the group, without line.patch
+1223:full
+1223:lint
+@fits+1223:full
+@fits+1223:lint
