@@ -1,4 +1,4 @@
-# 1223 has its own limit for uv since 24 December: alone, and with the group, without line.patch
+# 1223 has had its own limit for uv since 24 December: alone, and with the group, both without line.patch
 1223:full
 1223:lint
 @fits+1223:full
