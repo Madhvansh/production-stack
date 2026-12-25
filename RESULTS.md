@@ -1,28 +1,30 @@
 # Test results for open pull requests of production-stack
 
-24 December 2026, `main` at 405a2fa7. Of the 214 open pull requests, 91 look ready. Each of them was merged into `main` here and went through the project's own checks. The others are sorted in [QUEUE.md](QUEUE.md).
+24 and 25 December 2026, `main` at 405a2fa7. Of the 214 open pull requests, 92 look ready. Each of them was merged into `main` here and went through the project's own checks. The others are sorted in [QUEUE.md](QUEUE.md).
 
 Claude, an AI assistant, read the changes, wrote this page and set up the runs. The runs are real and linked below. They don't replace a maintainer's review.
 
 ## In short
 
-- **All 91 pass every check that applies to them**, [1106](https://github.com/vllm-project/production-stack/pull/1106), [1200](https://github.com/vllm-project/production-stack/pull/1200) and [1276](https://github.com/vllm-project/production-stack/pull/1276) after a small change that their authors made on the same day.
+- **All 92 pass every check that applies to them**, [1106](https://github.com/vllm-project/production-stack/pull/1106), [1200](https://github.com/vllm-project/production-stack/pull/1200), [1223](https://github.com/vllm-project/production-stack/pull/1223) and [1276](https://github.com/vllm-project/production-stack/pull/1276) after a small change that their authors made on 24 December.
 - **71 pull requests can go in together.** Merged one after another without a conflict, they pass as a whole: 551 Python tests, 166 chart tests, lint, a load test of the router, and a `helm upgrade` from `main`.
-- **The Python tests need two repairs first.** `main` can't install them any more, see below.
+- **With two real vLLM engines on a GPU** none of 11,177 requests under load failed, neither on `main` nor with the 71, and twelve faults that show on `main` were gone: [GPU.md](GPU.md).
+- **[1223](https://github.com/vllm-project/production-stack/pull/1223) should go in first.** `main` can't install the Python tests any more, see below.
 
 ## First: the Python tests can't be installed on main
 
-`uv sync --all-extras --all-groups` fails, so every pull request that touches Python gets a red check. There are two causes.
+`uv sync --all-extras --all-groups` fails, so every pull request that touches Python gets a red check. There are two causes, and [1223](https://github.com/vllm-project/production-stack/pull/1223) repairs both.
 
-1. `ubuntu-latest` now brings Python 3.14, and `sentencepiece` 0.2.0 has no package for it. [1223](https://github.com/vllm-project/production-stack/pull/1223) sets Python 3.12 and repairs that.
-2. `uv.lock` doesn't match `pyproject.toml`, so uv looks for a solution again on every run, for every Python version the project allows. Since the beginning of December some packages have rules of their own for Python 3.15 (cryptography, the OpenTelemetry exporter), so uv solves that version separately. There is none, because `vllm` 0.32.0 needs `torch` 2.13.0, and that has no package for Python 3.15. One line in `pyproject.toml` ends the search at 3.14: [line.patch](triage/patches/line.patch).
+1. `ubuntu-latest` now brings Python 3.14, and `sentencepiece` 0.2.0 has no package for it. [1223](https://github.com/vllm-project/production-stack/pull/1223) sets Python 3.12.
+2. `uv.lock` doesn't match `pyproject.toml`, so uv looks for a solution again on every run, for every Python version the project allows. Since the beginning of December some packages have rules of their own for Python 3.15 (cryptography, the OpenTelemetry exporter), so uv solves that version separately. There is none, because `vllm` 0.32.0 needs `torch` 2.13.0, and that has no package for Python 3.15. One line in `pyproject.toml` ends the search at 3.14. [1223](https://github.com/vllm-project/production-stack/pull/1223) has had it since the evening of 24 December. The runs before that used [line.patch](triage/patches/line.patch), which does the same.
 
 | Installed the way the project does it | Result |
 |---|---|
 | `main` | [fails after 2 seconds](https://github.com/Madhvansh/production-stack/actions/runs/51528170177) |
-| `main` with [1223](https://github.com/vllm-project/production-stack/pull/1223) | [fails after 2 seconds](https://github.com/Madhvansh/production-stack/actions/runs/51528170177) |
+| `main` with the first version of [1223](https://github.com/vllm-project/production-stack/pull/1223) | [fails after 2 seconds](https://github.com/Madhvansh/production-stack/actions/runs/51528170177) |
 | `main` with the line | [fails after 14 seconds](https://github.com/Madhvansh/production-stack/actions/runs/51536991906), now at `sentencepiece` |
 | `main` with both | [283 tests pass](https://github.com/Madhvansh/production-stack/actions/runs/51536991906) |
+| `main` with [1223](https://github.com/vllm-project/production-stack/pull/1223) as it is now | [283 tests pass](triage/by-hand/1223.json) |
 
 Issue [1139](https://github.com/vllm-project/production-stack/issues/1139) asks for a fresh lock file. That would be the lasting cure.
 
@@ -55,7 +57,7 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 
 [1106](https://github.com/vllm-project/production-stack/pull/1106) ([review](https://github.com/vllm-project/production-stack/pull/1106#pullrequestreview-6492775519)), [1200](https://github.com/vllm-project/production-stack/pull/1200) ([review](https://github.com/vllm-project/production-stack/pull/1200#pullrequestreview-6492772903)) and [1276](https://github.com/vllm-project/production-stack/pull/1276) ([review](https://github.com/vllm-project/production-stack/pull/1276#pullrequestreview-6492767202)) needed one, too. Their authors made it on the same day, and now all three pass everything.
 
-## All 91
+## All 92
 
 "Its tests without it" says how many tests of the pull request fail on `main` without its change. "Router" is 60 seconds of load on the router with four fake engines. "Chart" also covers `helm upgrade` of a release installed from `main`. Lint passes for all of them.
 
@@ -77,6 +79,7 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 | [1094](https://github.com/vllm-project/production-stack/pull/1094) | A reload lost three label settings. | 285 pass | 2 fail | pass | – | yes |
 | [1095](https://github.com/vllm-project/production-stack/pull/1095) | Uploads failed with the priority router, because its asynchronous call was not awaited. | 285 pass | 1 fail | pass | – | yes |
 | [1101](https://github.com/vllm-project/production-stack/pull/1101) | The KV-aware router's fallback for counting tokens blocked the whole router for up to ten seconds. | 285 pass | 2 fail | pass | – | yes |
+| [1106](https://github.com/vllm-project/production-stack/pull/1106) | Adds `/reset_prefix_cache` to the router. | 286 pass | 3 fail | pass | – | not with [1189](https://github.com/vllm-project/production-stack/pull/1189) |
 | [1109](https://github.com/vllm-project/production-stack/pull/1109) | Repairs broken links in the Terraform and AKS tutorials. | – | – | – | – | yes |
 | [1117](https://github.com/vllm-project/production-stack/pull/1117) | `--prefill-model-labels a-short` also matched pods labelled `a`. | 287 pass | 1 fail | pass | – | yes |
 | [1120](https://github.com/vllm-project/production-stack/pull/1120) | Outside providers' answers kept length and encoding headers that no longer fitted the body. | 299 pass | 16 fail | pass | – | yes |
@@ -111,6 +114,7 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 | [1191](https://github.com/vllm-project/production-stack/pull/1191) | With data-parallel vLLM only the last engine's numbers were kept; they are now added up (issue [1157](https://github.com/vllm-project/production-stack/issues/1157)). | 284 pass | 1 fail | pass | – | not with [1146](https://github.com/vllm-project/production-stack/pull/1146), [1226](https://github.com/vllm-project/production-stack/pull/1226), [1248](https://github.com/vllm-project/production-stack/pull/1248) |
 | [1197](https://github.com/vllm-project/production-stack/pull/1197) | `/sleep` and `/wake_up` answered 500 with service-name and static discovery, although the engine had already gone to sleep. | 285 pass | 2 fail | pass | – | yes |
 | [1198](https://github.com/vllm-project/production-stack/pull/1198) | The router added up the whole statistics window for every request; it now keeps a running sum. | 313 pass | 1 fail | pass | – | yes |
+| [1200](https://github.com/vllm-project/production-stack/pull/1200) | Pins the cache server image to v0.5.6, because later LMCache images no longer contain `lmcache_server`, which the chart starts. | – | 1 fail | – | 151 pass, upgrade works | yes |
 | [1204](https://github.com/vllm-project/production-stack/pull/1204) | Among equally loaded engines the priority router always took the first one in the alphabet. | 286 pass | 3 fail | pass | – | yes |
 | [1206](https://github.com/vllm-project/production-stack/pull/1206) | The average decoding length was always -1, because nothing ever recorded it (issue [1205](https://github.com/vllm-project/production-stack/issues/1205)). | 286 pass | 2 fail | pass | – | yes |
 | [1207](https://github.com/vllm-project/production-stack/pull/1207) | With a custom `--priority-field` vLLM never received the priority. | 285 pass | 2 fail | pass | – | yes |
@@ -118,6 +122,7 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 | [1215](https://github.com/vllm-project/production-stack/pull/1215) | Without a prefill or decode pod the P/D router failed with an IndexError and a 500; it now answers 503 with a reason (issue [1214](https://github.com/vllm-project/production-stack/issues/1214)). | 286 pass | 2 fail | pass | – | yes |
 | [1218](https://github.com/vllm-project/production-stack/pull/1218) | Sleep mode was only found in the container's `command`, not in `args`, where the operator puts it. | 303 pass | 1 fail | pass | – | yes |
 | [1219](https://github.com/vllm-project/production-stack/pull/1219) | `GET /v1/audio/voices?model=...` was refused, because the router only looked for the model in the body. | 290 pass | 3 fail | pass | – | not with [1040](https://github.com/vllm-project/production-stack/pull/1040), [1153](https://github.com/vllm-project/production-stack/pull/1153), [1209](https://github.com/vllm-project/production-stack/pull/1209), [1224](https://github.com/vllm-project/production-stack/pull/1224), [1230](https://github.com/vllm-project/production-stack/pull/1230) |
+| [1223](https://github.com/vllm-project/production-stack/pull/1223) | The Python tests can't be installed on `main`: `sentencepiece` 0.2.0 has no package for Python 3.14, and uv also looks for a solution for 3.15, where there is none (issue [1139](https://github.com/vllm-project/production-stack/issues/1139)). | 283 pass | – | – | – | yes, before them |
 | [1224](https://github.com/vllm-project/production-stack/pull/1224) | Model aliases did not work for audio and image uploads (issue [1143](https://github.com/vllm-project/production-stack/issues/1143)). | 303 pass | 14 fail | pass | – | not with [1095](https://github.com/vllm-project/production-stack/pull/1095), [1137](https://github.com/vllm-project/production-stack/pull/1137), [1219](https://github.com/vllm-project/production-stack/pull/1219) |
 | [1226](https://github.com/vllm-project/production-stack/pull/1226) | A `/metrics` answer without a single known vLLM metric was read as an idle engine; it now counts as a failed scrape (issue [1074](https://github.com/vllm-project/production-stack/issues/1074)). | 288 pass | 3 fail | pass | – | not with [1146](https://github.com/vllm-project/production-stack/pull/1146), [1191](https://github.com/vllm-project/production-stack/pull/1191) |
 | [1228](https://github.com/vllm-project/production-stack/pull/1228) | The chart's value schema refused the documented routing strategies `priority` and `loadaware`. | – | – | – | 149 pass, upgrade works | not with [1029](https://github.com/vllm-project/production-stack/pull/1029), [1151](https://github.com/vllm-project/production-stack/pull/1151) |
@@ -149,8 +154,6 @@ The order is Claude's opinion: the largest effect for users first. Nine of them 
 | [1275](https://github.com/vllm-project/production-stack/pull/1275) | IPv6 pod addresses gave broken engine URLs and a broken prefill host. | 289 pass | 3 fail | pass | – | not with [1092](https://github.com/vllm-project/production-stack/pull/1092) |
 | [1276](https://github.com/vllm-project/production-stack/pull/1276) | Router shutdown could hang: the pod watcher waited on the event loop that was waiting for the watcher to end. | 288 pass | 5 fail | pass | – | yes |
 | [1277](https://github.com/vllm-project/production-stack/pull/1277) | Moves the optional k8s-aibom sub-chart from 1.5.1 to 1.7.1; it stays off by default. | – | – | – | 149 pass, upgrade works | yes |
-| [1200](https://github.com/vllm-project/production-stack/pull/1200) | Pins the cache server image to v0.5.6, because later LMCache images no longer contain `lmcache_server`, which the chart starts. | – | 1 fail | – | 151 pass, upgrade works | yes |
-| [1106](https://github.com/vllm-project/production-stack/pull/1106) | Adds `/reset_prefix_cache` to the router. | 286 pass | 3 fail | pass | – | not with [1189](https://github.com/vllm-project/production-stack/pull/1189) |
 | [1279](https://github.com/vllm-project/production-stack/pull/1279) | Lists all 41 tutorials on one page, and links it from the README and the documentation. | – | – | – | – | yes |
 
 Notes:
@@ -165,7 +168,7 @@ The 71 that go together, in the order they were merged: [1004](https://github.co
 
 ## What was not tested
 
-- Anything with a GPU, a real vLLM engine or LMCache at work. The router ran against the project's four fake engines.
+- Everything on this page ran against the project's four fake engines. [GPU.md](GPU.md) has the 71 with two real vLLM engines on a GPU, and says what is still missing there.
 - The jobs that run on the project's own machine: `functionality-helm-chart.yml`, `operator-test.yml` and parts of `router-e2e-test.yml`.
 - The upgrade check uses three example files on a small cluster and looks at what Kubernetes accepts, not at running pods.
 - On `main`, 6 of the operator's 18 unit tests fail; no workflow runs them. [1166](https://github.com/vllm-project/production-stack/pull/1166), the only one here that touches the operator, adds no failure.
@@ -194,5 +197,6 @@ The 71 that go together, in the order they were merged: [1004](https://github.co
 | [51618553212](https://github.com/Madhvansh/production-stack/actions/runs/51618553212) | the group with [1106](https://github.com/vllm-project/production-stack/pull/1106): its own tests fail next to [1189](https://github.com/vllm-project/production-stack/pull/1189), everything else passes |
 | [51619637508](https://github.com/Madhvansh/production-stack/actions/runs/51619637508) | [1279](https://github.com/vllm-project/production-stack/pull/1279), and all 71 together: Python tests, lint |
 | [51620228455](https://github.com/Madhvansh/production-stack/actions/runs/51620228455) | [1106](https://github.com/vllm-project/production-stack/pull/1106) with two changed lines in its tests, alone and next to [1189](https://github.com/vllm-project/production-stack/pull/1189) |
+| [not on GitHub](triage/by-hand/1223.json) | [1223](https://github.com/vllm-project/production-stack/pull/1223) as it is now, alone and with all 71: Python tests and lint, with the same script on a rented machine |
 
 [README.md](README.md) says how the checks work. To repeat them for a new commit, change `triage/selection.txt` and push.

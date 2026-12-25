@@ -1,0 +1,892 @@
+{
+ "tokens_asked_for": 2000,
+ "engine A directly": {
+  "chat, streaming, left after 20 chunks": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "chat, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "completion, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 172.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 171.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  }
+ },
+ "main": {
+  "chat, streaming, left after 20 chunks": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "chat, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 173.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1827.0,
+     "seconds_until_the_engine_stopped": 11.51,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.53,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1828.0,
+     "seconds_until_the_engine_stopped": 11.59,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.58,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.64,
+     "finished": {
+      "length": 1.0
+     }
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 1827.0,
+    "median": 1829.0,
+    "p95": 1830.0,
+    "max": 1830.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 11.51,
+    "median": 11.58,
+    "p95": 11.64,
+    "max": 11.64
+   },
+   "finished": {
+    "length": 5.0
+   }
+  },
+  "completion, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.6,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.58,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.56,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.56,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.55,
+     "finished": {
+      "length": 1.0
+     }
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 1829.0,
+    "median": 1830.0,
+    "p95": 1830.0,
+    "max": 1830.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 11.55,
+    "median": 11.56,
+    "p95": 11.6,
+    "max": 11.6
+   },
+   "finished": {
+    "length": 5.0
+   }
+  },
+  "router: vllm:request_latency_seconds_count by status": {
+   "success": 15.0
+  },
+  "router: vllm:num_requests_running in the end": 0.0,
+  "errors_in_log": []
+ },
+ "group": {
+  "chat, streaming, left after 20 chunks": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "chat, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 169.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "completion, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 169.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "router: vllm:request_latency_seconds_count by status": {
+   "aborted": 15.0
+  },
+  "router: vllm:num_requests_running in the end": 0.0,
+  "errors_in_log": []
+ },
+ "p1040": {
+  "chat, streaming, left after 20 chunks": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "chat, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 169.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "completion, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 169.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 169.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 170.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "router: vllm:request_latency_seconds_count by status": {
+   "success": 15.0
+  },
+  "router: vllm:num_requests_running in the end": 0.0,
+  "errors_in_log": []
+ },
+ "p1234": {
+  "chat, streaming, left after 20 chunks": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    },
+    {
+     "tokens_when_the_client_left": 19.0,
+     "tokens_in_the_end": 19.0,
+     "tokens_after": 0.0,
+     "seconds_until_the_engine_stopped": 0.0,
+     "finished": {}
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+   },
+   "finished": {}
+  },
+  "chat, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 172.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1828.0,
+     "seconds_until_the_engine_stopped": 11.63,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1831.0,
+     "seconds_until_the_engine_stopped": 11.61,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.61,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 169.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1831.0,
+     "seconds_until_the_engine_stopped": 11.6,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.61,
+     "finished": {
+      "length": 1.0
+     }
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 1828.0,
+    "median": 1829.0,
+    "p95": 1831.0,
+    "max": 1831.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 11.6,
+    "median": 11.61,
+    "p95": 11.63,
+    "max": 11.63
+   },
+   "finished": {
+    "length": 5.0
+   }
+  },
+  "completion, not streaming, left after 1 s": {
+   "runs": [
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.54,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.58,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.55,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 171.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1829.0,
+     "seconds_until_the_engine_stopped": 11.6,
+     "finished": {
+      "length": 1.0
+     }
+    },
+    {
+     "tokens_when_the_client_left": 170.0,
+     "tokens_in_the_end": 2000.0,
+     "tokens_after": 1830.0,
+     "seconds_until_the_engine_stopped": 11.6,
+     "finished": {
+      "length": 1.0
+     }
+    }
+   ],
+   "tokens_after": {
+    "n": 5,
+    "min": 1829.0,
+    "median": 1830.0,
+    "p95": 1830.0,
+    "max": 1830.0
+   },
+   "seconds": {
+    "n": 5,
+    "min": 11.54,
+    "median": 11.58,
+    "p95": 11.6,
+    "max": 11.6
+   },
+   "finished": {
+    "length": 5.0
+   }
+  },
+  "router: vllm:request_latency_seconds_count by status": {
+   "aborted": 5.0,
+   "success": 10.0
+  },
+  "router: vllm:num_requests_running in the end": 0.0,
+  "errors_in_log": []
+ }
+}

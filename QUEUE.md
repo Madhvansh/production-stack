@@ -1,11 +1,11 @@
 # The open pull requests of production-stack, sorted
 
-24 December 2026, all 214, compared with `main` at 405a2fa7.
+24 and 25 December 2026, all 214, compared with `main` at 405a2fa7.
 
 | Group | Number |
 |---|---|
-| Looks ready, tested in [RESULTS.md](RESULTS.md) | 91 |
-| [Needs a small change](#needs-a-small-change) | 19 |
+| Looks ready, tested in [RESULTS.md](RESULTS.md) | 92 |
+| [Needs a small change](#needs-a-small-change) | 18 |
 | [There is another one for the same thing](#several-for-the-same-thing) | 13 |
 | [Already on main](#already-on-main) | 24 |
 | [Needs a maintainer's decision](#needs-a-maintainers-decision) | 38 |
@@ -34,7 +34,6 @@ Claude, an AI assistant, sorted them by reading the changes. It can be wrong: if
 | [1172](https://github.com/vllm-project/production-stack/pull/1172) | Fix(operator): resolve infinite reconcile loop | It ends an endless loop in the operator. One remark: only the wanted resources are compared, so a limit that is removed from the custom resource stays on the Deployment. |
 | [1176](https://github.com/vllm-project/production-stack/pull/1176) | [Bugfix][Router] Preserve fractional engine stats intervals | The sign-off check fails, because the sign-off has another mail address than the commits. |
 | [1216](https://github.com/vllm-project/production-stack/pull/1216) | [Doc][Bugfix] Fix the horizontal autoscaling tutorial setup | `observability/kube-prom-stack.yaml` would find no service of an installed release: [review](https://github.com/vllm-project/production-stack/pull/1216#pullrequestreview-6492771054). The rest corrects the autoscaling tutorial. |
-| [1223](https://github.com/vllm-project/production-stack/pull/1223) | [CI] Pin CI Python to 3.12 to unblock Python Tests | Right, and needed first. The Python tests also need one line in `pyproject.toml`: see [RESULTS.md](RESULTS.md). |
 | [1264](https://github.com/vllm-project/production-stack/pull/1264) | Capitalize Helm label | It would break `helm upgrade`. A variant works: [review](https://github.com/vllm-project/production-stack/pull/1264#pullrequestreview-6492765921). |
 | [1271](https://github.com/vllm-project/production-stack/pull/1271) | [Bugfix][Router] Recheck KV placement and refresh endpoint load on failover | A question to the author: with the default of 0 reroute attempts, a stale choice uses up the only attempt, and the client gets a 503 although other replicas could serve. |
 

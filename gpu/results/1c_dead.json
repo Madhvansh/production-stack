@@ -1,0 +1,192 @@
+{
+ "main": {
+  "answers": [
+   {
+    "streaming": false,
+    "status": 200,
+    "content_type": "application/json",
+    "body": "(an answer)",
+    "seconds": 0.06
+   },
+   {
+    "streaming": false,
+    "status": 500,
+    "content_type": "text/plain; charset=utf-8",
+    "body": "Internal Server Error",
+    "seconds": 0.01
+   },
+   {
+    "streaming": false,
+    "status": 200,
+    "content_type": "application/json",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": false,
+    "status": 500,
+    "content_type": "text/plain; charset=utf-8",
+    "body": "Internal Server Error",
+    "seconds": 0.01
+   },
+   {
+    "streaming": true,
+    "status": 200,
+    "content_type": "text/event-stream; charset=utf-8",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": true,
+    "status": 500,
+    "content_type": "text/plain; charset=utf-8",
+    "body": "Internal Server Error",
+    "seconds": 0.01
+   },
+   {
+    "streaming": true,
+    "status": 200,
+    "content_type": "text/event-stream; charset=utf-8",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": true,
+    "status": 500,
+    "content_type": "text/plain; charset=utf-8",
+    "body": "Internal Server Error",
+    "seconds": 0.01
+   }
+  ],
+  "errors_in_log": [
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):"
+  ]
+ },
+ "group": {
+  "answers": [
+   {
+    "streaming": false,
+    "status": 200,
+    "content_type": "application/json",
+    "body": "(an answer)",
+    "seconds": 0.05
+   },
+   {
+    "streaming": false,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   },
+   {
+    "streaming": false,
+    "status": 200,
+    "content_type": "application/json",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": false,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   },
+   {
+    "streaming": true,
+    "status": 200,
+    "content_type": "text/event-stream; charset=utf-8",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": true,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   },
+   {
+    "streaming": true,
+    "status": 200,
+    "content_type": "text/event-stream; charset=utf-8",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": true,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   }
+  ],
+  "errors_in_log": []
+ },
+ "p1164": {
+  "answers": [
+   {
+    "streaming": false,
+    "status": 200,
+    "content_type": "application/json",
+    "body": "(an answer)",
+    "seconds": 0.05
+   },
+   {
+    "streaming": false,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   },
+   {
+    "streaming": false,
+    "status": 200,
+    "content_type": "application/json",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": false,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   },
+   {
+    "streaming": true,
+    "status": 200,
+    "content_type": "text/event-stream; charset=utf-8",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": true,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   },
+   {
+    "streaming": true,
+    "status": 200,
+    "content_type": "text/event-stream; charset=utf-8",
+    "body": "(an answer)",
+    "seconds": 0.04
+   },
+   {
+    "streaming": true,
+    "status": 503,
+    "content_type": "application/json",
+    "body": "{\"error\":\"Failed to connect to backend: Cannot connect to host 127.0.0.1:8199 ssl:default [Connect call failed ('127.0.0.1', 8199)]\"}",
+    "seconds": 0.0
+   }
+  ],
+  "errors_in_log": []
+ }
+}

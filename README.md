@@ -18,6 +18,6 @@ This branch of a fork runs the project's own checks on open pull requests of [vl
 | upgrade | installs `main`'s chart with three of the project's example files on a kind cluster, then `helm upgrade` to the merged chart. The pods don't start there; what counts is whether Kubernetes accepts every object |
 | operator | the operator's unit tests, compared with `main`, where six of them fail |
 
-What it can't check: anything that needs a GPU, a running engine or a real cluster.
+What it can't check: anything that needs a GPU, a running engine or a real cluster. [GPU.md](GPU.md) has tests with two real vLLM engines, which ran on a rented machine.
 
 Claude, an AI assistant, wrote these scripts.

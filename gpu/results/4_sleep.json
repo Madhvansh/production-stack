@@ -1,0 +1,514 @@
+{
+ "answers before any sleep": {
+  "A": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+  "B": "The three large rivers in Europe are the Rhine, Danube, and Mississippi."
+ },
+ "main": {
+  "POST /sleep?level=1": {
+   "status": 500,
+   "body": "Internal Server Error",
+   "seconds": 0.95
+  },
+  "engine says is_sleeping after it": true,
+  "GET /is_sleeping": {
+   "status": 200,
+   "body": "{\"is_sleeping\":true}",
+   "seconds": 0.0
+  },
+  "access log of the engine, /sleep": [
+   "\"POST /sleep?level=1 HTTP/1.1\" 200 OK"
+  ],
+  "six requests while A sleeps": {
+   "routed": {
+    "A": 3,
+    "B": 3
+   },
+   "answers": [
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    }
+   ]
+  },
+  "engine A healthy after them": 200,
+  "POST /wake_up?tags=weights&tags=kv_cache": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 500,
+    "body": "Internal Server Error",
+    "seconds": 0.18
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=kv_cache HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": true,
+   "woken directly with the first tag": {
+    "status": 200,
+    "engine says is_sleeping": false
+   },
+   "answer afterwards is right": true
+  },
+  "POST /wake_up?tags=kv_cache&tags=weights": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 500,
+    "body": "Internal Server Error",
+    "seconds": 0.15
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=weights HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": true,
+   "woken directly with the first tag": {
+    "status": 200,
+    "engine says is_sleeping": false
+   },
+   "answer afterwards is right": true
+  },
+  "four answers through the router afterwards": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "errors_in_log": [
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):"
+  ]
+ },
+ "group": {
+  "POST /sleep?level=1": {
+   "status": 200,
+   "body": "{\"status\":\"success\"}",
+   "seconds": 0.12
+  },
+  "engine says is_sleeping after it": true,
+  "GET /is_sleeping": {
+   "status": 200,
+   "body": "{\"is_sleeping\":true}",
+   "seconds": 0.0
+  },
+  "access log of the engine, /sleep": [
+   "\"POST /sleep?level=1 HTTP/1.1\" 200 OK"
+  ],
+  "six requests while A sleeps": {
+   "routed": {
+    "A": 3,
+    "B": 3
+   },
+   "answers": [
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    }
+   ]
+  },
+  "engine A healthy after them": 200,
+  "POST /wake_up?tags=weights&tags=kv_cache": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 200,
+    "body": "{\"status\":\"success\"}",
+    "seconds": 0.32
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=weights&tags=kv_cache HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": false,
+   "answer afterwards is right": true
+  },
+  "POST /wake_up?tags=kv_cache&tags=weights": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 200,
+    "body": "{\"status\":\"success\"}",
+    "seconds": 0.32
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=kv_cache&tags=weights HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": false,
+   "answer afterwards is right": true
+  },
+  "four answers through the router afterwards": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "errors_in_log": []
+ },
+ "p1189": {
+  "POST /sleep?level=1": {
+   "status": 500,
+   "body": "Internal Server Error",
+   "seconds": 0.13
+  },
+  "engine says is_sleeping after it": true,
+  "GET /is_sleeping": {
+   "status": 200,
+   "body": "{\"is_sleeping\":true}",
+   "seconds": 0.0
+  },
+  "access log of the engine, /sleep": [
+   "\"POST /sleep?level=1 HTTP/1.1\" 200 OK"
+  ],
+  "six requests while A sleeps": {
+   "routed": {
+    "A": 3,
+    "B": 3
+   },
+   "answers": [
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    }
+   ]
+  },
+  "engine A healthy after them": 200,
+  "POST /wake_up?tags=weights&tags=kv_cache": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 500,
+    "body": "Internal Server Error",
+    "seconds": 0.33
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=weights&tags=kv_cache HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": false,
+   "answer afterwards is right": true
+  },
+  "POST /wake_up?tags=kv_cache&tags=weights": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 500,
+    "body": "Internal Server Error",
+    "seconds": 0.33
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=kv_cache&tags=weights HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": false,
+   "answer afterwards is right": true
+  },
+  "four answers through the router afterwards": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "errors_in_log": [
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):"
+  ]
+ },
+ "p1197": {
+  "POST /sleep?level=1": {
+   "status": 200,
+   "body": "{\"status\":\"success\"}",
+   "seconds": 0.12
+  },
+  "engine says is_sleeping after it": true,
+  "GET /is_sleeping": {
+   "status": 200,
+   "body": "{\"is_sleeping\":true}",
+   "seconds": 0.0
+  },
+  "access log of the engine, /sleep": [
+   "\"POST /sleep?level=1 HTTP/1.1\" 200 OK"
+  ],
+  "six requests while A sleeps": {
+   "routed": {
+    "A": 3,
+    "B": 3
+   },
+   "answers": [
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    }
+   ]
+  },
+  "engine A healthy after them": 200,
+  "POST /wake_up?tags=weights&tags=kv_cache": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 200,
+    "body": "{\"status\":\"success\"}",
+    "seconds": 0.18
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=kv_cache HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": true,
+   "woken directly with the first tag": {
+    "status": 200,
+    "engine says is_sleeping": false
+   },
+   "answer afterwards is right": true
+  },
+  "POST /wake_up?tags=kv_cache&tags=weights": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 200,
+    "body": "{\"status\":\"success\"}",
+    "seconds": 0.15
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=weights HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": true,
+   "woken directly with the first tag": {
+    "status": 200,
+    "engine says is_sleeping": false
+   },
+   "answer afterwards is right": true
+  },
+  "four answers through the router afterwards": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "errors_in_log": []
+ },
+ "p1106x1197": {
+  "POST /sleep?level=1": {
+   "status": 200,
+   "body": "{\"status\":\"sleeping\",\"level\":1}",
+   "seconds": 0.12
+  },
+  "engine says is_sleeping after it": true,
+  "GET /is_sleeping": {
+   "status": 200,
+   "body": "{\"is_sleeping\":true}",
+   "seconds": 0.0
+  },
+  "access log of the engine, /sleep": [
+   "\"POST /sleep?level=1 HTTP/1.1\" 200 OK"
+  ],
+  "six requests while A sleeps": {
+   "routed": {
+    "A": 3,
+    "B": 3
+   },
+   "answers": [
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    },
+    {
+     "status": null,
+     "seconds": 12.0,
+     "error": "TimeoutError: timed out",
+     "right": false
+    },
+    {
+     "status": 200,
+     "seconds": 0.1,
+     "error": null,
+     "right": true
+    }
+   ]
+  },
+  "engine A healthy after them": 200,
+  "POST /wake_up?tags=weights&tags=kv_cache": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 200,
+    "body": "{\"status\":\"sleeping\",\"tags\":[\"kv_cache\"]}",
+    "seconds": 0.18
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=kv_cache HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": true,
+   "woken directly with the first tag": {
+    "status": 200,
+    "engine says is_sleeping": false
+   },
+   "answer afterwards is right": true
+  },
+  "POST /wake_up?tags=kv_cache&tags=weights": {
+   "before, engine says is_sleeping": true,
+   "answer": {
+    "status": 200,
+    "body": "{\"status\":\"sleeping\",\"tags\":[\"weights\"]}",
+    "seconds": 0.15
+   },
+   "access log of the engine": [
+    "\"POST /wake_up?tags=weights HTTP/1.1\" 200 OK"
+   ],
+   "after, engine says is_sleeping": true,
+   "woken directly with the first tag": {
+    "status": 200,
+    "engine says is_sleeping": false
+   },
+   "answer afterwards is right": true
+  },
+  "four answers through the router afterwards": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "errors_in_log": []
+ }
+}

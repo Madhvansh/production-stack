@@ -1,0 +1,62 @@
+{
+ "main": [
+  {
+   "just before the client leaves": 100,
+   "2 s after": 100,
+   "3 s after": 100,
+   "4 s after": 100
+  },
+  {
+   "just before the client leaves": 100,
+   "2 s after": 100,
+   "3 s after": 100,
+   "4 s after": 100
+  },
+  {
+   "just before the client leaves": 100,
+   "2 s after": 100,
+   "3 s after": 100,
+   "4 s after": 100
+  }
+ ],
+ "group": [
+  {
+   "just before the client leaves": 100,
+   "2 s after": 0,
+   "3 s after": 0,
+   "4 s after": 0
+  },
+  {
+   "just before the client leaves": 100,
+   "2 s after": 0,
+   "3 s after": 0,
+   "4 s after": 0
+  },
+  {
+   "just before the client leaves": 100,
+   "2 s after": 0,
+   "3 s after": 0,
+   "4 s after": 0
+  }
+ ],
+ "p1040": [
+  {
+   "just before the client leaves": 100,
+   "2 s after": 0,
+   "3 s after": 0,
+   "4 s after": 0
+  },
+  {
+   "just before the client leaves": 100,
+   "2 s after": 0,
+   "3 s after": 0,
+   "4 s after": 0
+  },
+  {
+   "just before the client leaves": 100,
+   "2 s after": 0,
+   "3 s after": 0,
+   "4 s after": 0
+  }
+ ]
+}

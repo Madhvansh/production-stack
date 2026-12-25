@@ -1,0 +1,164 @@
+{
+ "main": {
+  "engine A answers": [
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.1
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.1
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.0
+   }
+  ],
+  "engine A is frozen": [
+   {
+    "longest wait for /version, s": 9.53,
+    "requests to /version": 35,
+    "the completion itself": 500,
+    "after, s": 10.0
+   },
+   {
+    "longest wait for /version, s": 9.52,
+    "requests to /version": 35,
+    "the completion itself": 500,
+    "after, s": 10.0
+   },
+   {
+    "longest wait for /version, s": 9.51,
+    "requests to /version": 35,
+    "the completion itself": 500,
+    "after, s": 10.0
+   }
+  ],
+  "errors_in_log": [
+   "[2026-12-24 20:22:09,200] ERROR: Failed to scrape metrics from http://127.0.0.1:8101: HTTPConnectionPool(host='127.0.0.1', port=8101): Read timed out. (read timeout=5) (engine_stats.py:136:vllm_router.stats.engine_stats)",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "[2026-12-24 20:22:19,215] ERROR: Failed to scrape metrics from http://127.0.0.1:8101: HTTPConnectionPool(host='127.0.0.1', port=8101): Read timed out. (read timeout=5) (engine_stats.py:136:vllm_router.stats.engine_stats)"
+  ]
+ },
+ "group": {
+  "engine A answers": [
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.1
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.1
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.0
+   }
+  ],
+  "engine A is frozen": [
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 129,
+    "the completion itself": 500,
+    "after, s": 10.0
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 129,
+    "the completion itself": 500,
+    "after, s": 10.0
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 129,
+    "the completion itself": 500,
+    "after, s": 10.0
+   }
+  ],
+  "errors_in_log": [
+   "[2026-12-24 20:23:09,916] ERROR: Failed to scrape metrics from http://127.0.0.1:8101: HTTPConnectionPool(host='127.0.0.1', port=8101): Read timed out. (read timeout=5) (engine_stats.py:176:vllm_router.stats.engine_stats)",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "[2026-12-24 20:23:19,930] ERROR: Failed to scrape metrics from http://127.0.0.1:8101: HTTPConnectionPool(host='127.0.0.1', port=8101): Read timed out. (read timeout=5) (engine_stats.py:176:vllm_router.stats.engine_stats)",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):"
+  ]
+ },
+ "p1101": {
+  "engine A answers": [
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.1
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.0
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 10,
+    "the completion itself": 200,
+    "after, s": 0.0
+   }
+  ],
+  "engine A is frozen": [
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 129,
+    "the completion itself": 500,
+    "after, s": 10.0
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 129,
+    "the completion itself": 500,
+    "after, s": 10.0
+   },
+   {
+    "longest wait for /version, s": 0.0,
+    "requests to /version": 129,
+    "the completion itself": 500,
+    "after, s": 10.0
+   }
+  ],
+  "errors_in_log": [
+   "[2026-12-24 20:24:10,600] ERROR: Failed to scrape metrics from http://127.0.0.1:8101: HTTPConnectionPool(host='127.0.0.1', port=8101): Read timed out. (read timeout=5) (engine_stats.py:136:vllm_router.stats.engine_stats)",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "Traceback (most recent call last):",
+   "[2026-12-24 20:24:20,619] ERROR: Failed to scrape metrics from http://127.0.0.1:8101: HTTPConnectionPool(host='127.0.0.1', port=8101): Read timed out. (read timeout=5) (engine_stats.py:136:vllm_router.stats.engine_stats)",
+   "ERROR:    Exception in ASGI application",
+   "Traceback (most recent call last):"
+  ]
+ }
+}

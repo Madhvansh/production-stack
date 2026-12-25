@@ -1,0 +1,53 @@
+{
+ "main": {
+  "client, average s": 1.148,
+  "client, each": [
+   1.142,
+   1.149,
+   1.146,
+   1.149,
+   1.147,
+   1.15,
+   1.149,
+   1.15
+  ],
+  "router, vllm:avg_decoding_length per engine": {
+   "A": -1.0,
+   "B": -1.0
+  }
+ },
+ "group": {
+  "client, average s": 1.148,
+  "client, each": [
+   1.142,
+   1.149,
+   1.147,
+   1.15,
+   1.148,
+   1.151,
+   1.149,
+   1.152
+  ],
+  "router, vllm:avg_decoding_length per engine": {
+   "A": 1.1460902690887451,
+   "B": 1.15028715133667
+  }
+ },
+ "p1206": {
+  "client, average s": 1.149,
+  "client, each": [
+   1.142,
+   1.15,
+   1.148,
+   1.15,
+   1.148,
+   1.151,
+   1.149,
+   1.152
+  ],
+  "router, vllm:avg_decoding_length per engine": {
+   "A": 1.1465551257133484,
+   "B": 1.150402009487152
+  }
+ }
+}

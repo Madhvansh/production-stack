@@ -1,0 +1,1297 @@
+{
+ "engine A": {
+  "good": {
+   "chat": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "chat, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   }
+  },
+  "refused": {
+   "temperature -1": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "temperature -1, streaming": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "max_tokens above the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "prompt longer than the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "messages missing": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   }
+  },
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "Qwen/Qwen3-0.6B",
+     "object": "model",
+     "created": 1798139851,
+     "owned_by": "vllm",
+     "root": "Qwen/Qwen3-0.6B",
+     "parent": null,
+     "max_model_len": 16384,
+     "permission": [
+      {
+       "id": "modelperm-b48b57807a379f9e",
+       "object": "model_permission",
+       "created": 1798139851,
+       "allow_create_engine": false,
+       "allow_sampling": true,
+       "allow_logprobs": true,
+       "allow_search_indices": false,
+       "allow_view": true,
+       "allow_fine_tuning": false,
+       "organization": "*",
+       "group": null,
+       "is_blocking": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "engine B": {
+  "good": {
+   "chat": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "chat, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   }
+  },
+  "refused": {
+   "temperature -1": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "temperature -1, streaming": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "max_tokens above the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "prompt longer than the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "messages missing": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   }
+  }
+ },
+ "main": {
+  "good": {
+   "chat": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ],
+    "request_id": [
+     "check-0",
+     "check-0"
+    ]
+   },
+   "chat, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ],
+    "request_id": [
+     "check-0",
+     "check-0"
+    ]
+   },
+   "completion": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ],
+    "request_id": [
+     "check-0",
+     "check-0"
+    ]
+   },
+   "completion, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ],
+    "request_id": [
+     "check-0",
+     "check-0"
+    ]
+   }
+  },
+  "refused": {
+   "temperature -1": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "temperature -1, streaming": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "max_tokens above the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "prompt longer than the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "messages missing": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   }
+  },
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "Qwen/Qwen3-0.6B",
+     "object": "model",
+     "created": 1798139865,
+     "owned_by": "vllm",
+     "root": null,
+     "parent": null
+    }
+   ]
+  },
+  "routed": {
+   "A": 9,
+   "B": 9
+  },
+  "unknown model": {
+   "status": 404,
+   "body": "{\"error\":\"Model 'no-such-model' not found. Available models can be listed at /v1/models.\"}"
+  },
+  "not json": {
+   "status": 400,
+   "body": "{\"error\":\"Invalid request: request body must be valid JSON.\"}"
+  },
+  "errors_in_log": []
+ },
+ "group": {
+  "good": {
+   "chat": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "chat, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   }
+  },
+  "refused": {
+   "temperature -1": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "temperature -1, streaming": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "max_tokens above the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "prompt longer than the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "messages missing": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   }
+  },
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "Qwen/Qwen3-0.6B",
+     "object": "model",
+     "created": 1798139879,
+     "owned_by": "vllm",
+     "root": null,
+     "parent": null
+    }
+   ]
+  },
+  "routed": {
+   "A": 9,
+   "B": 9
+  },
+  "unknown model": {
+   "status": 404,
+   "body": "{\"error\":\"Model 'no-such-model' not found. Available models can be listed at /v1/models.\"}"
+  },
+  "not json": {
+   "status": 400,
+   "body": "{\"error\":\"Invalid request: request body must be valid JSON.\"}"
+  },
+  "errors_in_log": []
+ },
+ "p1169": {
+  "good": {
+   "chat": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "chat, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     },
+     {
+      "status": 200,
+      "text": "The three large rivers in Europe are the Rhine, Danube, and Mississippi.",
+      "tokens": [
+       24,
+       18
+      ],
+      "finish": "stop",
+      "done": true,
+      "parts": 20
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length"
+     }
+    ],
+    "content_type": "application/json",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   },
+   "completion, streaming": {
+    "answers": [
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     },
+     {
+      "status": 200,
+      "text": " Paris. The capital of France is also the capital of the Republic of France. The capital of France is also the capital of the European Union. The capital of France is also the capital of the United",
+      "tokens": [
+       5,
+       40
+      ],
+      "finish": "length",
+      "done": true,
+      "parts": 41
+     }
+    ],
+    "content_type": "text/event-stream; charset=utf-8",
+    "headers_sent_twice": [],
+    "request_id": [
+     "check-0"
+    ]
+   }
+  },
+  "refused": {
+   "temperature -1": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "temperature -1, streaming": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "max_tokens above the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"max_tokens=1000000 cannot be greater than max_model_len=16384. Please request fewer output tokens. (parameter=max_tokens, value=1000000)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "prompt longer than the context": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your prompt contains at least 16385 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=16385)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   },
+   "messages missing": {
+    "answers": [
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     },
+     {
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"1 validation error:\\n  {'type': 'missing', 'loc': 'body.messages', 'msg': 'Field required', 'input': '<dict of 5 items>'}\",\"type\":\"Bad Request\",\"param\":\"body.messages\",\"code\":400}}"
+     }
+    ],
+    "content_type": "application/json"
+   }
+  },
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "Qwen/Qwen3-0.6B",
+     "object": "model",
+     "created": 1798139892,
+     "owned_by": "vllm",
+     "root": null,
+     "parent": null
+    }
+   ]
+  },
+  "routed": {
+   "A": 9,
+   "B": 9
+  },
+  "unknown model": {
+   "status": 404,
+   "body": "{\"error\":\"Model 'no-such-model' not found. Available models can be listed at /v1/models.\"}"
+  },
+  "not json": {
+   "status": 400,
+   "body": "{\"error\":\"Invalid request: request body must be valid JSON.\"}"
+  },
+  "errors_in_log": []
+ },
+ "compared": {
+  "main": {
+   "chat": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ]
+   },
+   "chat, streaming": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ]
+   },
+   "completion": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ]
+   },
+   "completion, streaming": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": [
+     "date",
+     "x-request-id"
+    ]
+   },
+   "temperature -1": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "temperature -1, streaming": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "max_tokens above the context": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "prompt longer than the context": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "messages missing": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   }
+  },
+  "group": {
+   "chat": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "chat, streaming": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "completion": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "completion, streaming": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "temperature -1": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "temperature -1, streaming": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "max_tokens above the context": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "prompt longer than the context": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "messages missing": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   }
+  },
+  "p1169": {
+   "chat": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "chat, streaming": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "completion": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "completion, streaming": {
+    "same_as_engine": true,
+    "status": [
+     200,
+     200
+    ],
+    "headers_sent_twice": []
+   },
+   "temperature -1": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "temperature -1, streaming": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "max_tokens above the context": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "prompt longer than the context": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   },
+   "messages missing": {
+    "status_engine": 400,
+    "status_router": [
+     400,
+     400
+    ],
+    "same_body": true
+   }
+  }
+ }
+}

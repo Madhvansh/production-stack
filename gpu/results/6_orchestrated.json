@@ -1,0 +1,730 @@
+{
+ "engine B directly": {
+  "chat": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.",
+   "body": "{\"id\":\"chatcmpl-8cc4a883130e6156\",\"object\":\"chat.completion\",\"created\":1798144655,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1678,\"completion_tokens\":11,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_tokens\":1664,\"multimodal_",
+   "error": null,
+   "seconds": 0.12,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "chat, streaming": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "text": "Item 3 is on shelf 21.",
+   "body": "data: {\"id\":\"chatcmpl-83c4952686e06e09\",\"object\":\"chat.completion.chunk\",\"created\":1798144658,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"logprobs\":null,\"finish_reason\":null}],\"prompt_token_ids\":null,\"prompt_text\":null}\n\ndata: {\"id\":\"chatcmpl-83c4952686e06e09\",\"object\":\"chat.completion.chunk\",\"created\":1798144658,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"Item\"},\"logprobs\":null,\"finish_reason\":null,\"token_ids\":null}]}\n\ndata: {\"id\":\"chatcmpl-83c4952686e06e09\",\"object\":\"chat.completion.chunk\",\"created\":1798144658,\"model\":\"Qw",
+   "error": null,
+   "seconds": 0.12,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "completion": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": " Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and",
+   "body": "{\"id\":\"cmpl-b4f9d5ce1e2d2dc1\",\"object\":\"text_completion\",\"created\":1798144660,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and\",\"logprobs\":null,\"finish_reason\":\"length\",\"stop_reason\":null,\"token_ids\":null,\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1655,\"total_tokens\":1695,\"completion_tokens\":40,\"prompt_tokens_details\":{\"cached_toke",
+   "error": null,
+   "seconds": 0.3,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 40.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 1655.0
+    }
+   }
+  },
+  "chat with min_tokens 20": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.  \n\nAnswer: 21.  \n\nAnswer: 21",
+   "body": "{\"id\":\"chatcmpl-a6c9bc52970325d4\",\"object\":\"chat.completion\",\"created\":1798144663,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.  \\n\\nAnswer: 21.  \\n\\nAnswer: 21\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1691,\"completion_tokens\":24,\"prompt_tokens_details\":{\"cached_tokens\":0,\"create",
+   "error": null,
+   "seconds": 0.2,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 24.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "refused by the decoder only (min_tokens above max_tokens)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=40, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by the decoder only, streaming": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=40, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by both (temperature -1)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "/v1/responses": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "<think>\nOkay, let's see. The question is asking which shelf item 3 is on. The user provided a list of items with their respective shelf numbers. Let me start by scanning through the list to find item 3.\n\nLooking at the list, the items are numbered from 0 to",
+   "body": "{\"id\":\"resp_8a15ab2c960bf17d\",\"created_at\":1798144672,\"incomplete_details\":{\"reason\":\"max_output_tokens\"},\"instructions\":null,\"metadata\":null,\"model\":\"Qwen/Qwen3-0.6B\",\"object\":\"response\",\"output\":[{\"id\":\"msg_bff56e10e35c9bff\",\"content\":[{\"annotations\":[],\"text\":\"<think>\\nOkay, let's see. The question is asking which shelf item 3 is on. The user provided a list of items with their respective shelf numbers. Let me start by scanning through the list to find item 3.\\n\\nLooking at the list, the items are numbered from 0 to\",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"comple",
+   "error": null,
+   "seconds": 0.43,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 60.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 1663.0
+    }
+   }
+  }
+ },
+ "main": {
+  "chat": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.",
+   "body": "{\"id\":\"chatcmpl-d53ed8cd-6d80-458c-9120-ce555807b017\",\"object\":\"chat.completion\",\"created\":1798144687,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1678,\"completion_tokens\":11,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_token",
+   "error": null,
+   "seconds": 0.14,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "chat, streaming": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "text": "Item 3 is on shelf 21.",
+   "body": "data: {\"id\":\"chatcmpl-2d33cbcf-c3ab-4ead-a45d-976a55ef5981\",\"object\":\"chat.completion.chunk\",\"created\":1798144690,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"logprobs\":null,\"finish_reason\":null}],\"prompt_token_ids\":null,\"prompt_text\":null}\n\ndata: {\"id\":\"chatcmpl-2d33cbcf-c3ab-4ead-a45d-976a55ef5981\",\"object\":\"chat.completion.chunk\",\"created\":1798144690,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"Item\"},\"logprobs\":null,\"finish_reason\":null,\"token_ids\":null}]}\n\ndata: {\"id\":\"chatcmpl-2d33cbcf-c3ab-4ead-a45d-976a55ef5981\",\"obje",
+   "error": null,
+   "seconds": 0.14,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "completion": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": " Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and",
+   "body": "{\"id\":\"cmpl-c0869825-e9c7-4c86-9358-4cb02e041f95\",\"object\":\"text_completion\",\"created\":1798144692,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and\",\"logprobs\":null,\"finish_reason\":\"length\",\"stop_reason\":null,\"token_ids\":null,\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1655,\"total_tokens\":1695,\"completion_tokens\":40,\"prompt_tokens_de",
+   "error": null,
+   "seconds": 0.33,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1655.0
+    },
+    "B": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 40.0,
+     "external_prefix_cache_hits_total": 1655.0,
+     "external_prefix_cache_queries_total": 1655.0
+    }
+   }
+  },
+  "chat with min_tokens 20": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Prefill failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=1, got 20.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by the decoder only (min_tokens above max_tokens)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Prefill failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=1, got 50.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by the decoder only, streaming": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Prefill failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=1, got 50.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by both (temperature -1)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Prefill failed: {\\\"error\\\":{\\\"message\\\":\\\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":\\\"temperature\\\",\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "/v1/responses": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Okay, item 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 0 is on. Let me ",
+   "body": "{\"id\":\"resp_bc7cf27be077ad36\",\"created_at\":1798144704,\"incomplete_details\":{\"reason\":\"max_output_tokens\"},\"instructions\":null,\"metadata\":null,\"model\":\"Qwen/Qwen3-0.6B\",\"object\":\"response\",\"output\":[{\"id\":\"msg_8a3e0e701c7cde6e\",\"content\":[{\"annotations\":[],\"text\":\"Okay, item 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 3 is on. Let me 0 is on. Let me \",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"completed\",\"type\":\"message\",\"phase\":null}],\"parallel_tool_calls\":true,\"temperature\":0.0,\"tool_choice\":\"none\",\"tools\":[],\"top_p\"",
+   "error": null,
+   "seconds": 0.84,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 60.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1663.0
+    },
+    "B": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 60.0,
+     "external_prefix_cache_hits_total": 1663.0,
+     "external_prefix_cache_queries_total": 1663.0
+    }
+   }
+  },
+  "errors_in_log": [
+   "[2026-12-24 20:38:15,235] ERROR: [d49429bf-2d3d-460d-b672-03de9cad958b] Prefill failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=1, got 20.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:854:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:38:17,561] ERROR: [efff799b-ad30-4ee2-91a4-8437d4186fa4] Prefill failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=1, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:854:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:38:19,889] ERROR: [0029bbdb-1bce-434b-a6a3-70e4ab9a11b7] Prefill failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=1, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:854:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:38:22,216] ERROR: [63d1508b-93ec-456e-b80e-cbe3fea7702e] Prefill failed with status 400: {\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}} (request.py:854:vllm_router.services.request_service.request)"
+  ]
+ },
+ "group": {
+  "chat": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.",
+   "body": "{\"id\":\"chatcmpl-e1356f56-538c-474c-be34-681c96632c66\",\"object\":\"chat.completion\",\"created\":1798144720,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1678,\"completion_tokens\":11,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_token",
+   "error": null,
+   "seconds": 0.14,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "chat, streaming": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "text": "Item 3 is on shelf 21.",
+   "body": "data: {\"id\":\"chatcmpl-8c5477e7-5080-46cb-8c77-185498e26253\",\"object\":\"chat.completion.chunk\",\"created\":1798144722,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"logprobs\":null,\"finish_reason\":null}],\"prompt_token_ids\":null,\"prompt_text\":null}\n\ndata: {\"id\":\"chatcmpl-8c5477e7-5080-46cb-8c77-185498e26253\",\"object\":\"chat.completion.chunk\",\"created\":1798144722,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"Item\"},\"logprobs\":null,\"finish_reason\":null,\"token_ids\":null}]}\n\ndata: {\"id\":\"chatcmpl-8c5477e7-5080-46cb-8c77-185498e26253\",\"obje",
+   "error": null,
+   "seconds": 0.14,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "completion": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": " Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and",
+   "body": "{\"id\":\"cmpl-8777071b-bd88-4321-8b2e-b384fb5045ce\",\"object\":\"text_completion\",\"created\":1798144725,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and\",\"logprobs\":null,\"finish_reason\":\"length\",\"stop_reason\":null,\"token_ids\":null,\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1655,\"total_tokens\":1695,\"completion_tokens\":40,\"prompt_tokens_de",
+   "error": null,
+   "seconds": 0.32,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1655.0
+    },
+    "B": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 40.0,
+     "external_prefix_cache_hits_total": 1655.0,
+     "external_prefix_cache_queries_total": 1655.0
+    }
+   }
+  },
+  "chat with min_tokens 20": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.  \n\nAnswer: 21.  \n\nAnswer: 21",
+   "body": "{\"id\":\"chatcmpl-9d06f2c6-4c85-42a4-b655-f1cefbea9afa\",\"object\":\"chat.completion\",\"created\":1798144728,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.  \\n\\nAnswer: 21.  \\n\\nAnswer: 21\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1691,\"completion_tokens\":24,\"prompt_tokens_details\":{\"cach",
+   "error": null,
+   "seconds": 0.22,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 24.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "refused by the decoder only (min_tokens above max_tokens)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Decode failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=40, got 50.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.06,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by the decoder only, streaming": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Decode failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=40, got 50.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.06,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by both (temperature -1)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Prefill failed: {\\\"error\\\":{\\\"message\\\":\\\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":\\\"temperature\\\",\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "/v1/responses": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "<think>\nOkay, let's see. The question is asking which shelf item 3 is on. The user provided a list of items with their respective shelf numbers. Let me start by scanning through the list to find item 3.\n\nLooking at the list, the items are numbered from 0 to",
+   "body": "{\"id\":\"resp_a70f67fa2d187570\",\"created_at\":1798144737,\"incomplete_details\":{\"reason\":\"max_output_tokens\"},\"instructions\":null,\"metadata\":null,\"model\":\"Qwen/Qwen3-0.6B\",\"object\":\"response\",\"output\":[{\"id\":\"msg_bc8a309bb74d7488\",\"content\":[{\"annotations\":[],\"text\":\"<think>\\nOkay, let's see. The question is asking which shelf item 3 is on. The user provided a list of items with their respective shelf numbers. Let me start by scanning through the list to find item 3.\\n\\nLooking at the list, the items are numbered from 0 to\",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"comple",
+   "error": null,
+   "seconds": 0.46,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1663.0
+    },
+    "B": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 60.0,
+     "external_prefix_cache_hits_total": 1663.0,
+     "external_prefix_cache_queries_total": 1663.0
+    }
+   }
+  },
+  "errors_in_log": [
+   "[2026-12-24 20:38:50,613] ERROR: [8dcf6447-9555-459c-8853-641c2b05b096] Decode failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=40, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:1066:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:38:52,992] ERROR: [2a5b9c2e-4b6c-4da6-9619-52bb6189b9a8] Decode failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=40, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:1066:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:38:55,324] ERROR: [c99d195c-5c26-48e5-b1cf-571ad647701b] Prefill failed with status 400: {\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}} (request.py:1019:vllm_router.services.request_service.request)"
+  ]
+ },
+ "p1126": {
+  "chat": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.",
+   "body": "{\"id\":\"chatcmpl-e231f75a-bccc-4924-adb2-004a5a8fd497\",\"object\":\"chat.completion\",\"created\":1798144752,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1678,\"completion_tokens\":11,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_token",
+   "error": null,
+   "seconds": 0.14,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "chat, streaming": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "text": "Item 3 is on shelf 21.",
+   "body": "data: {\"id\":\"chatcmpl-5481b99a-8ea4-4f07-85c1-d66878c3dc47\",\"object\":\"chat.completion.chunk\",\"created\":1798144755,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"logprobs\":null,\"finish_reason\":null}],\"prompt_token_ids\":null,\"prompt_text\":null}\n\ndata: {\"id\":\"chatcmpl-5481b99a-8ea4-4f07-85c1-d66878c3dc47\",\"object\":\"chat.completion.chunk\",\"created\":1798144755,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"Item\"},\"logprobs\":null,\"finish_reason\":null,\"token_ids\":null}]}\n\ndata: {\"id\":\"chatcmpl-5481b99a-8ea4-4f07-85c1-d66878c3dc47\",\"obje",
+   "error": null,
+   "seconds": 0.14,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 11.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "completion": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": " Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and",
+   "body": "{\"id\":\"cmpl-670d1f0e-14cb-43bb-8fe2-e49b9f587cbc\",\"object\":\"text_completion\",\"created\":1798144757,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" Let's see... Hmm, the question is asking for the shelf number of item 3. Let me check the list again. The items are listed from 0 to 148, and\",\"logprobs\":null,\"finish_reason\":\"length\",\"stop_reason\":null,\"token_ids\":null,\"prompt_logprobs\":null,\"prompt_token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1655,\"total_tokens\":1695,\"completion_tokens\":40,\"prompt_tokens_de",
+   "error": null,
+   "seconds": 0.33,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1655.0
+    },
+    "B": {
+     "prompt_tokens_total": 1655.0,
+     "generation_tokens_total": 40.0,
+     "external_prefix_cache_hits_total": 1655.0,
+     "external_prefix_cache_queries_total": 1655.0
+    }
+   }
+  },
+  "chat with min_tokens 20": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "Item 3 is on shelf 21.  \n\nAnswer: 21.  \n\nAnswer: 21",
+   "body": "{\"id\":\"chatcmpl-7a6730a7-1b1b-4793-9a68-2ab3af4c6e73\",\"object\":\"chat.completion\",\"created\":1798144760,\"model\":\"Qwen/Qwen3-0.6B\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Item 3 is on shelf 21.  \\n\\nAnswer: 21.  \\n\\nAnswer: 21\",\"refusal\":null,\"annotations\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":null,\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":null,\"routed_experts\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.32.0-6a94facf\",\"usage\":{\"prompt_tokens\":1667,\"total_tokens\":1691,\"completion_tokens\":24,\"prompt_tokens_details\":{\"cach",
+   "error": null,
+   "seconds": 0.23,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 24.0,
+     "external_prefix_cache_hits_total": 1667.0,
+     "external_prefix_cache_queries_total": 1667.0
+    }
+   }
+  },
+  "refused by the decoder only (min_tokens above max_tokens)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Decode failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=40, got 50.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.06,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by the decoder only, streaming": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Decode failed: {\\\"error\\\":{\\\"message\\\":\\\"min_tokens must be less than or equal to max_tokens=40, got 50.\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":null,\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.06,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1667.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1667.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "refused by both (temperature -1)": {
+   "status": 400,
+   "content_type": "application/json",
+   "text": null,
+   "body": "{\"error\":\"Prefill failed: {\\\"error\\\":{\\\"message\\\":\\\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":\\\"temperature\\\",\\\"code\\\":400}}\"}",
+   "error": null,
+   "seconds": 0.01,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 0.0
+    },
+    "B": {
+     "prompt_tokens_total": 0.0,
+     "generation_tokens_total": 0.0,
+     "external_prefix_cache_hits_total": 0.0,
+     "external_prefix_cache_queries_total": 0.0
+    }
+   }
+  },
+  "/v1/responses": {
+   "status": 200,
+   "content_type": "application/json",
+   "text": "<think>\nOkay, let's see. The question is asking which shelf item 3 is on. The user provided a list of items with their respective shelf numbers. Let me start by scanning through the list to find item 3.\n\nLooking at the list, the items are numbered from 0 to",
+   "body": "{\"id\":\"resp_a5f7ca39876d8eb4\",\"created_at\":1798144769,\"incomplete_details\":{\"reason\":\"max_output_tokens\"},\"instructions\":null,\"metadata\":null,\"model\":\"Qwen/Qwen3-0.6B\",\"object\":\"response\",\"output\":[{\"id\":\"msg_913ebdf878a925e5\",\"content\":[{\"annotations\":[],\"text\":\"<think>\\nOkay, let's see. The question is asking which shelf item 3 is on. The user provided a list of items with their respective shelf numbers. Let me start by scanning through the list to find item 3.\\n\\nLooking at the list, the items are numbered from 0 to\",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"comple",
+   "error": null,
+   "seconds": 0.46,
+   "tokens": {
+    "A": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 1.0,
+     "external_prefix_cache_hits_total": 0,
+     "external_prefix_cache_queries_total": 1663.0
+    },
+    "B": {
+     "prompt_tokens_total": 1663.0,
+     "generation_tokens_total": 60.0,
+     "external_prefix_cache_hits_total": 1663.0,
+     "external_prefix_cache_queries_total": 1663.0
+    }
+   }
+  },
+  "errors_in_log": [
+   "[2026-12-24 20:39:22,866] ERROR: [593b4d91-311a-40ac-ad7c-b057b6f2a020] Decode failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=40, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:913:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:39:25,254] ERROR: [dc943f95-b45c-4c40-9836-6735d40a3845] Decode failed with status 400: {\"error\":{\"message\":\"min_tokens must be less than or equal to max_tokens=40, got 50.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}} (request.py:913:vllm_router.services.request_service.request)",
+   "[2026-12-24 20:39:27,583] ERROR: [73705a0c-e492-459f-aeba-2f93b7ddff8b] Prefill failed with status 400: {\"error\":{\"message\":\"temperature must be non-negative, got -1.0. (parameter=temperature, value=-1.0)\",\"type\":\"BadRequestError\",\"param\":\"temperature\",\"code\":400}} (request.py:866:vllm_router.services.request_service.request)"
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "engine directly": {
+  "A": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 200,
+    "body": "{\"success\":true}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 0
+   },
+   "reset during a request": {
+    "status": 200,
+    "body": "{\"success\":false}"
+   }
+  },
+  "B": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 200,
+    "body": "{\"success\":true}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 0
+   },
+   "reset during a request": {
+    "status": 200,
+    "body": "{\"success\":false}"
+   }
+  }
+ },
+ "main": {
+  "A": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset during a request": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   }
+  },
+  "B": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset during a request": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   }
+  },
+  "without an id": {
+   "status": 404,
+   "body": "{\"detail\":\"Not Found\"}"
+  },
+  "unknown id": {
+   "status": 404,
+   "body": "{\"detail\":\"Not Found\"}"
+  },
+  "errors_in_log": []
+ },
+ "group": {
+  "A": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset during a request": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   }
+  },
+  "B": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset during a request": {
+    "status": 404,
+    "body": "{\"detail\":\"Not Found\"}"
+   }
+  },
+  "without an id": {
+   "status": 404,
+   "body": "{\"detail\":\"Not Found\"}"
+  },
+  "unknown id": {
+   "status": 404,
+   "body": "{\"detail\":\"Not Found\"}"
+  },
+  "errors_in_log": []
+ },
+ "p1106": {
+  "A": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 200,
+    "body": "{\"success\":true}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 0
+   },
+   "reset during a request": {
+    "status": 200,
+    "body": "{\"success\":false}"
+   }
+  },
+  "B": {
+   "second time": {
+    "prompt": 2225,
+    "from the cache": 2224
+   },
+   "reset": {
+    "status": 200,
+    "body": "{\"success\":true}"
+   },
+   "after the reset": {
+    "prompt": 2225,
+    "from the cache": 0
+   },
+   "reset during a request": {
+    "status": 200,
+    "body": "{\"success\":false}"
+   }
+  },
+  "without an id": {
+   "status": 400,
+   "body": "{\"error\":\"Invalid request: missing target Engine Id.\"}"
+  },
+  "unknown id": {
+   "status": 400,
+   "body": "{\"error\":\"Engine with Id nobody not found.\"}"
+  },
+  "errors_in_log": []
+ }
+}

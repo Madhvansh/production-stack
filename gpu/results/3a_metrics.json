@@ -1,0 +1,2082 @@
+{
+ "main": {
+  "prefix cache": {
+   "answers": {
+    "200": 24
+   },
+   "engines_before": {
+    "A": {
+     "vllm:prefix_cache_queries_total": 14321335.0,
+     "vllm:prefix_cache_hits_total": 11315520.0
+    },
+    "B": {
+     "vllm:prefix_cache_queries_total": 11930281.0,
+     "vllm:prefix_cache_hits_total": 9419344.0
+    }
+   },
+   "after": {
+    "A": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 0.0,
+      "vllm:gpu_prefix_cache_hits_total": 0.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": null,
+      "vllm:kv_cache_usage_perc": null,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": -1.0,
+      "vllm:avg_latency": 0.07307912906010945,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 14344274.0,
+      "vllm:prefix_cache_hits_total": 11336288.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    },
+    "B": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 0.0,
+      "vllm:gpu_prefix_cache_hits_total": 0.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": null,
+      "vllm:kv_cache_usage_perc": null,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": -1.0,
+      "vllm:avg_latency": 0.07238743702570598,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 11953220.0,
+      "vllm:prefix_cache_hits_total": 9440112.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    }
+   }
+  },
+  "queue": {
+   "answers": {
+    "200": 300
+   },
+   "readings": [
+    {
+     "seconds": 1798142566.8,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07307912906010945,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14346148.0,
+       "vllm:prefix_cache_hits_total": 11336288.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2544169611307421
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07238743702570598,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11955094.0,
+       "vllm:prefix_cache_hits_total": 9440112.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.25465253239104835
+      }
+     }
+    },
+    {
+     "seconds": 1798142568.4,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07307912906010945,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14346148.0,
+       "vllm:prefix_cache_hits_total": 11336288.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2968197879858657
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07238743702570598,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11955094.0,
+       "vllm:prefix_cache_hits_total": 9440112.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.29658421672555946
+      }
+     }
+    },
+    {
+     "seconds": 1798142570.0,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07307912906010945,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14346148.0,
+       "vllm:prefix_cache_hits_total": 11336288.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07238743702570598,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11955094.0,
+       "vllm:prefix_cache_hits_total": 9440112.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     }
+    },
+    {
+     "seconds": 1798142571.6,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07307912906010945,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14346148.0,
+       "vllm:prefix_cache_hits_total": 11336288.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07238743702570598,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11955094.0,
+       "vllm:prefix_cache_hits_total": 9440112.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     }
+    },
+    {
+     "seconds": 1798142573.3,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07307912906010945,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14346148.0,
+       "vllm:prefix_cache_hits_total": 11336288.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4127208480565371
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07238743702570598,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11955094.0,
+       "vllm:prefix_cache_hits_total": 9440112.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4127208480565371
+      }
+     }
+    },
+    {
+     "seconds": 1798142574.9,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07307912906010945,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14346148.0,
+       "vllm:prefix_cache_hits_total": 11336288.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.44452296819787984
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07238743702570598,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11955094.0,
+       "vllm:prefix_cache_hits_total": 9440112.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4433451118963486
+      }
+     }
+    }
+   ]
+  },
+  "afterwards": {
+   "A": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 0.0,
+     "vllm:gpu_prefix_cache_hits_total": 0.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": null,
+     "vllm:kv_cache_usage_perc": null,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": -1.0,
+     "vllm:avg_latency": 37.22107315540314,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 14348814.0,
+     "vllm:prefix_cache_hits_total": 11336288.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   },
+   "B": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 0.0,
+     "vllm:gpu_prefix_cache_hits_total": 0.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": null,
+     "vllm:kv_cache_usage_perc": null,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": -1.0,
+     "vllm:avg_latency": 37.31133533000946,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 11957760.0,
+     "vllm:prefix_cache_hits_total": 9440112.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   }
+  },
+  "metrics_page": "# HELP python_gc_objects_collected_total Objects collected during gc\n# TYPE python_gc_objects_collected_total counter\npython_gc_objects_collected_total{generation=\"0\"} 9762.0\npython_gc_objects_collected_total{generation=\"1\"} 1035.0\npython_gc_objects_collected_total{generation=\"2\"} 309.0\n# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC\n# TYPE python_gc_objects_uncollectable_total counter\npython_gc_objects_uncollectable_total{generation=\"0\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"1\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"2\"} 0.0\n# HELP python_gc_collections_total Number of times this generation was collected\n# TYPE python_gc_collections_total counter\npython_gc_collections_total{generation=\"0\"} 1497.0\npython_gc_collections_total{generation=\"1\"} 136.0\npython_gc_collections_total{generation=\"2\"} 9.0\n# HELP python_info Python platform information\n# TYPE python_info gauge\npython_info{implementation=\"CPython\",major=\"3\",minor=\"12\",patchlevel=\"3\",version=\"3.12.3\"} 1.0\n# HELP process_virtual_memory_bytes Virtual memory size in bytes.\n# TYPE process_virtual_memory_bytes gauge\nprocess_virtual_memory_bytes 1.386328064e+010\n# HELP process_resident_memory_bytes Resident memory size in bytes.\n# TYPE process_resident_memory_bytes gauge\nprocess_resident_memory_bytes 1.122070528e+09\n# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.\n# TYPE process_start_time_seconds gauge\nprocess_start_time_seconds 1.7981425343e+09\n# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.\n# TYPE process_cpu_seconds_total counter\nprocess_cpu_seconds_total 16.7\n# HELP process_open_fds Number of open file descriptors.\n# TYPE process_open_fds gauge\nprocess_open_fds 32.0\n# HELP process_max_fds Maximum number of open file descriptors.\n# TYPE process_max_fds gauge\nprocess_max_fds 1.048576e+06\n# HELP vllm:semantic_cache_hits Number of semantic cache hits\n# TYPE vllm:semantic_cache_hits gauge\n# HELP vllm:semantic_cache_misses Number of semantic cache misses\n# TYPE vllm:semantic_cache_misses gauge\n# HELP vllm:semantic_cache_hit_ratio Ratio of semantic cache hits to total lookups\n# TYPE vllm:semantic_cache_hit_ratio gauge\n# HELP vllm:semantic_cache_size Number of entries in the semantic cache\n# TYPE vllm:semantic_cache_size gauge\n# HELP vllm:semantic_cache_latency Average latency for semantic cache lookups\n# TYPE vllm:semantic_cache_latency gauge\n# HELP vllm:num_requests_running Number of running requests\n# TYPE vllm:num_requests_running gauge\nvllm:num_requests_running{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_requests_running{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_requests_waiting Number of waiting requests\n# TYPE vllm:num_requests_waiting gauge\n# HELP vllm:gpu_prefix_cache_hit_rate GPU Prefix Cache Hit Rate\n# TYPE vllm:gpu_prefix_cache_hit_rate gauge\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_hits_total Total GPU Prefix Cache Hits\n# TYPE vllm:gpu_prefix_cache_hits_total gauge\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_queries_total Total GPU Prefix Cache Queries\n# TYPE vllm:gpu_prefix_cache_queries_total gauge\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:current_qps Current Queries Per Second\n# TYPE vllm:current_qps gauge\nvllm:current_qps{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:current_qps{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:avg_decoding_length Average Decoding Length\n# TYPE vllm:avg_decoding_length gauge\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8102\"} -1.0\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8101\"} -1.0\n# HELP vllm:num_prefill_requests Number of Prefill Requests\n# TYPE vllm:num_prefill_requests gauge\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_decoding_requests Number of Decoding Requests\n# TYPE vllm:num_decoding_requests gauge\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_incoming_requests_total Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_total counter\nvllm:num_incoming_requests_total{model=\"Qwen/Qwen3-0.6B\"} 324.0\n# HELP vllm:num_incoming_requests_created Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_created gauge\nvllm:num_incoming_requests_created{model=\"Qwen/Qwen3-0.6B\"} 1.7981425467581654e+09\n# HELP vllm:healthy_pods_total Number of healthy vLLM pods\n# TYPE vllm:healthy_pods_total gauge\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8101\"} 1.0\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8102\"} 1.0\n# HELP vllm:avg_latency Average end-to-end request latency\n# TYPE vllm:avg_latency gauge\nvllm:avg_latency{server=\"http://127.0.0.1:8102\"} 37.31133533000946\nvllm:avg_latency{server=\"http://127.0.0.1:8101\"} 37.22107315540314\n# HELP vllm:avg_itl Average Inter-Token Latency\n# TYPE vllm:avg_itl gauge\nvllm:avg_itl{server=\"http://127.0.0.1:8102\"} -1.0\nvllm:avg_itl{server=\"http://127.0.0.1:8101\"} -1.0\n# HELP vllm:num_requests_swapped Number of swapped requests\n# TYPE vllm:num_requests_swapped gauge\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:input_tokens_total Total input tokens processed\n# TYPE vllm:input_tokens_total counter\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 27479.0\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 27479.0\n# HELP vllm:input_tokens_created Total input tokens processed\n# TYPE vllm:input_tokens_created gauge\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.798142546878964e+09\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.798142546990399e+09\n# HELP vllm:output_tokens_total Total output tokens generated\n# TYPE vllm:output_tokens_total counter\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 90096.0\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 90096.0\n# HELP vllm:output_tokens_created Total output tokens generated\n# TYPE vllm:output_tokens_created gauge\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981425468789842e+09\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981425469904163e+09\n# HELP vllm:request_errors_total Total request errors\n# TYPE vllm:request_errors_total counter\n# HELP vllm:request_latency_seconds End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds histogram\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 5584.03950047493\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 5597.570506095886\n# HELP vllm:request_latency_seconds_created End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds_created gauge\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 1.7981425468790421e+09\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 1.7981425469904726e+09\n# HELP router_cpu_usage_percent CPU usage percent\n# TYPE router_cpu_usage_percent gauge\nrouter_cpu_usage_percent 2.5\n# HELP router_memory_usage_percent Memory usage percent\n# TYPE router_memory_usage_percent gauge\nrouter_memory_usage_percent 14.7\n# HELP router_disk_usage_percent Disk usage percent\n# TYPE router_disk_usage_percent gauge\nrouter_disk_usage_percent 4.5\n",
+  "errors_in_log": []
+ },
+ "group": {
+  "prefix cache": {
+   "answers": {
+    "200": 24
+   },
+   "engines_before": {
+    "A": {
+     "vllm:prefix_cache_queries_total": 14348814.0,
+     "vllm:prefix_cache_hits_total": 11336288.0
+    },
+    "B": {
+     "vllm:prefix_cache_queries_total": 11957760.0,
+     "vllm:prefix_cache_hits_total": 9440112.0
+    }
+   },
+   "after": {
+    "A": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 14371753.0,
+      "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.7902345663747491,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": 0.0001430511474609375,
+      "vllm:avg_latency": 0.07309989134470622,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 14371753.0,
+      "vllm:prefix_cache_hits_total": 11357056.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    },
+    "B": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 11980699.0,
+      "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.7896767959866114,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": 0.00012348095575968424,
+      "vllm:avg_latency": 0.07156133651733398,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 11980699.0,
+      "vllm:prefix_cache_hits_total": 9460880.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    }
+   }
+  },
+  "queue": {
+   "answers": {
+    "200": 300
+   },
+   "readings": [
+    {
+     "seconds": 1798142660.9,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14373627.0,
+       "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7901315374331058,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2391048292108363,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.0001430511474609375,
+       "vllm:avg_latency": 0.07309989134470622,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14373627.0,
+       "vllm:prefix_cache_hits_total": 11357056.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.25842167255594817
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 11982573.0,
+       "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7895532954399693,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2431095406360424,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012348095575968424,
+       "vllm:avg_latency": 0.07156133651733398,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11982573.0,
+       "vllm:prefix_cache_hits_total": 9460880.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2581861012956419
+      }
+     }
+    },
+    {
+     "seconds": 1798142662.5,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14373627.0,
+       "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7901315374331058,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2391048292108363,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.0001430511474609375,
+       "vllm:avg_latency": 0.07309989134470622,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14373627.0,
+       "vllm:prefix_cache_hits_total": 11357056.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.30200235571260303
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 11982573.0,
+       "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7895532954399693,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2431095406360424,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012348095575968424,
+       "vllm:avg_latency": 0.07156133651733398,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11982573.0,
+       "vllm:prefix_cache_hits_total": 9460880.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3034157832744405
+      }
+     }
+    },
+    {
+     "seconds": 1798142664.1,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14373627.0,
+       "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7901315374331058,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2391048292108363,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.0001430511474609375,
+       "vllm:avg_latency": 0.07309989134470622,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14373627.0,
+       "vllm:prefix_cache_hits_total": 11357056.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33592461719670197
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 11982573.0,
+       "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7895532954399693,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2431095406360424,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012348095575968424,
+       "vllm:avg_latency": 0.07156133651733398,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11982573.0,
+       "vllm:prefix_cache_hits_total": 9460880.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3356890459363958
+      }
+     }
+    },
+    {
+     "seconds": 1798142665.7,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14373627.0,
+       "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7901315374331058,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3660777385159011,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.0001430511474609375,
+       "vllm:avg_latency": 0.07309989134470622,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14373627.0,
+       "vllm:prefix_cache_hits_total": 11357056.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3790341578327444
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 11982573.0,
+       "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7895532954399693,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.36560659599528855,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012348095575968424,
+       "vllm:avg_latency": 0.07156133651733398,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11982573.0,
+       "vllm:prefix_cache_hits_total": 9460880.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.37879858657243815
+      }
+     }
+    },
+    {
+     "seconds": 1798142667.4,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14373627.0,
+       "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7901315374331058,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3660777385159011,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.0001430511474609375,
+       "vllm:avg_latency": 0.07309989134470622,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14373627.0,
+       "vllm:prefix_cache_hits_total": 11357056.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4113074204946996
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 11982573.0,
+       "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7895532954399693,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.36560659599528855,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012348095575968424,
+       "vllm:avg_latency": 0.07156133651733398,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11982573.0,
+       "vllm:prefix_cache_hits_total": 9460880.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.41083627797408717
+      }
+     }
+    },
+    {
+     "seconds": 1798142669.0,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14373627.0,
+       "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7901315374331058,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3660777385159011,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.0001430511474609375,
+       "vllm:avg_latency": 0.07309989134470622,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14373627.0,
+       "vllm:prefix_cache_hits_total": 11357056.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.44240282685512367
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 11982573.0,
+       "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7895532954399693,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.36560659599528855,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012348095575968424,
+       "vllm:avg_latency": 0.07156133651733398,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 11982573.0,
+       "vllm:prefix_cache_hits_total": 9460880.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.44310954063604235
+      }
+     }
+    }
+   ]
+  },
+  "afterwards": {
+   "A": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 14376293.0,
+     "vllm:gpu_prefix_cache_hits_total": 11357056.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.7899850121307349,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": 9.029070536295573e-05,
+     "vllm:avg_latency": 37.296297992070514,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 14376293.0,
+     "vllm:prefix_cache_hits_total": 11357056.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   },
+   "B": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 11985239.0,
+     "vllm:gpu_prefix_cache_hits_total": 9460880.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.7893776669785225,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": 8.780479431152343e-05,
+     "vllm:avg_latency": 37.39335303624471,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 11985239.0,
+     "vllm:prefix_cache_hits_total": 9460880.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   }
+  },
+  "metrics_page": "# HELP python_gc_objects_collected_total Objects collected during gc\n# TYPE python_gc_objects_collected_total counter\npython_gc_objects_collected_total{generation=\"0\"} 9585.0\npython_gc_objects_collected_total{generation=\"1\"} 1237.0\npython_gc_objects_collected_total{generation=\"2\"} 299.0\n# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC\n# TYPE python_gc_objects_uncollectable_total counter\npython_gc_objects_uncollectable_total{generation=\"0\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"1\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"2\"} 0.0\n# HELP python_gc_collections_total Number of times this generation was collected\n# TYPE python_gc_collections_total counter\npython_gc_collections_total{generation=\"0\"} 1507.0\npython_gc_collections_total{generation=\"1\"} 137.0\npython_gc_collections_total{generation=\"2\"} 9.0\n# HELP python_info Python platform information\n# TYPE python_info gauge\npython_info{implementation=\"CPython\",major=\"3\",minor=\"12\",patchlevel=\"3\",version=\"3.12.3\"} 1.0\n# HELP process_virtual_memory_bytes Virtual memory size in bytes.\n# TYPE process_virtual_memory_bytes gauge\nprocess_virtual_memory_bytes 1.371334656e+010\n# HELP process_resident_memory_bytes Resident memory size in bytes.\n# TYPE process_resident_memory_bytes gauge\nprocess_resident_memory_bytes 1.123479552e+09\n# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.\n# TYPE process_start_time_seconds gauge\nprocess_start_time_seconds 1.79814262841e+09\n# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.\n# TYPE process_cpu_seconds_total counter\nprocess_cpu_seconds_total 16.650000000000002\n# HELP process_open_fds Number of open file descriptors.\n# TYPE process_open_fds gauge\nprocess_open_fds 28.0\n# HELP process_max_fds Maximum number of open file descriptors.\n# TYPE process_max_fds gauge\nprocess_max_fds 1.048576e+06\n# HELP vllm:semantic_cache_hits Number of semantic cache hits\n# TYPE vllm:semantic_cache_hits gauge\n# HELP vllm:semantic_cache_misses Number of semantic cache misses\n# TYPE vllm:semantic_cache_misses gauge\n# HELP vllm:semantic_cache_hit_ratio Ratio of semantic cache hits to total lookups\n# TYPE vllm:semantic_cache_hit_ratio gauge\n# HELP vllm:semantic_cache_size Number of entries in the semantic cache\n# TYPE vllm:semantic_cache_size gauge\n# HELP vllm:semantic_cache_latency Average latency for semantic cache lookups\n# TYPE vllm:semantic_cache_latency gauge\n# HELP vllm:num_requests_running Number of running requests\n# TYPE vllm:num_requests_running gauge\nvllm:num_requests_running{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_requests_running{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_requests_waiting Number of waiting requests\n# TYPE vllm:num_requests_waiting gauge\nvllm:num_requests_waiting{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_requests_waiting{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:kv_cache_usage_perc GPU KV-cache usage\n# TYPE vllm:kv_cache_usage_perc gauge\nvllm:kv_cache_usage_perc{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 0.0\nvllm:kv_cache_usage_perc{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_hit_rate GPU Prefix Cache Hit Rate\n# TYPE vllm:gpu_prefix_cache_hit_rate gauge\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8101\"} 0.7899850121307349\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8102\"} 0.7893776669785225\n# HELP vllm:gpu_prefix_cache_hits_total Total GPU Prefix Cache Hits\n# TYPE vllm:gpu_prefix_cache_hits_total gauge\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8101\"} 1.1357056e+07\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8102\"} 9.46088e+06\n# HELP vllm:gpu_prefix_cache_queries_total Total GPU Prefix Cache Queries\n# TYPE vllm:gpu_prefix_cache_queries_total gauge\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8101\"} 1.4376293e+07\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8102\"} 1.1985239e+07\n# HELP vllm:current_qps Current Queries Per Second\n# TYPE vllm:current_qps gauge\nvllm:current_qps{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:current_qps{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:avg_decoding_length Average Decoding Length\n# TYPE vllm:avg_decoding_length gauge\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8102\"} 8.780479431152343e-05\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8101\"} 9.029070536295573e-05\n# HELP vllm:num_prefill_requests Number of Prefill Requests\n# TYPE vllm:num_prefill_requests gauge\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_decoding_requests Number of Decoding Requests\n# TYPE vllm:num_decoding_requests gauge\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_incoming_requests_total Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_total counter\nvllm:num_incoming_requests_total{model=\"Qwen/Qwen3-0.6B\"} 324.0\n# HELP vllm:num_incoming_requests_created Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_created gauge\nvllm:num_incoming_requests_created{model=\"Qwen/Qwen3-0.6B\"} 1.7981426408608317e+09\n# HELP vllm:healthy_pods_total Number of healthy vLLM pods\n# TYPE vllm:healthy_pods_total gauge\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8101\"} 1.0\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8102\"} 1.0\n# HELP vllm:avg_latency Average end-to-end request latency\n# TYPE vllm:avg_latency gauge\nvllm:avg_latency{server=\"http://127.0.0.1:8102\"} 37.39335303624471\nvllm:avg_latency{server=\"http://127.0.0.1:8101\"} 37.296297992070514\n# HELP vllm:avg_itl Average Inter-Token Latency\n# TYPE vllm:avg_itl gauge\nvllm:avg_itl{server=\"http://127.0.0.1:8102\"} -1.0\nvllm:avg_itl{server=\"http://127.0.0.1:8101\"} -1.0\n# HELP vllm:num_requests_swapped Number of swapped requests\n# TYPE vllm:num_requests_swapped gauge\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:input_tokens_total Total input tokens processed\n# TYPE vllm:input_tokens_total counter\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 27479.0\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 27479.0\n# HELP vllm:input_tokens_created Total input tokens processed\n# TYPE vllm:input_tokens_created gauge\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981426409828103e+09\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981426410936663e+09\n# HELP vllm:output_tokens_total Total output tokens generated\n# TYPE vllm:output_tokens_total counter\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 90096.0\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 90096.0\n# HELP vllm:output_tokens_created Total output tokens generated\n# TYPE vllm:output_tokens_created gauge\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981426409828296e+09\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981426410936835e+09\n# HELP vllm:request_errors_total Total request errors\n# TYPE vllm:request_errors_total counter\n# HELP vllm:request_latency_seconds End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds histogram\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"240.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"480.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"960.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"1920.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"7680.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 5595.323916196823\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"240.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"480.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"960.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"1920.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"7680.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 5609.863669395447\n# HELP vllm:request_latency_seconds_created End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds_created gauge\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 1.7981426409828947e+09\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 1.798142641093768e+09\n# HELP router_cpu_usage_percent CPU usage percent\n# TYPE router_cpu_usage_percent gauge\nrouter_cpu_usage_percent 10.2\n# HELP router_memory_usage_percent Memory usage percent\n# TYPE router_memory_usage_percent gauge\nrouter_memory_usage_percent 14.7\n# HELP router_disk_usage_percent Disk usage percent\n# TYPE router_disk_usage_percent gauge\nrouter_disk_usage_percent 4.5\n",
+  "errors_in_log": []
+ },
+ "p1146": {
+  "prefix cache": {
+   "answers": {
+    "200": 24
+   },
+   "engines_before": {
+    "A": {
+     "vllm:prefix_cache_queries_total": 14376293.0,
+     "vllm:prefix_cache_hits_total": 11357056.0
+    },
+    "B": {
+     "vllm:prefix_cache_queries_total": 11985239.0,
+     "vllm:prefix_cache_hits_total": 9460880.0
+    }
+   },
+   "after": {
+    "A": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 14399232.0,
+      "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.7901688090031468,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": null,
+      "vllm:kv_cache_usage_perc": null,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": -1.0,
+      "vllm:avg_latency": 0.07342346509297688,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 14399232.0,
+      "vllm:prefix_cache_hits_total": 11377824.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    },
+    "B": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 12008178.0,
+      "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.7895992214639057,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": null,
+      "vllm:kv_cache_usage_perc": null,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": -1.0,
+      "vllm:avg_latency": 0.07257662216822307,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 12008178.0,
+      "vllm:prefix_cache_hits_total": 9481648.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    }
+   }
+  },
+  "queue": {
+   "answers": {
+    "200": 300
+   },
+   "readings": [
+    {
+     "seconds": 1798142754.5,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14401102.0,
+       "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7900662046557271,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07342346509297688,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14401102.0,
+       "vllm:prefix_cache_hits_total": 11377824.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.25912838633686686
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 12010056.0,
+       "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7894757526526105,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07257662216822307,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12010056.0,
+       "vllm:prefix_cache_hits_total": 9481648.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.25912838633686686
+      }
+     }
+    },
+    {
+     "seconds": 1798142756.1,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14401102.0,
+       "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7900662046557271,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07342346509297688,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14401102.0,
+       "vllm:prefix_cache_hits_total": 11377824.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.30176678445229677
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 12010056.0,
+       "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7894757526526105,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07257662216822307,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12010056.0,
+       "vllm:prefix_cache_hits_total": 9481648.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.30200235571260303
+      }
+     }
+    },
+    {
+     "seconds": 1798142757.7,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14401102.0,
+       "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7900662046557271,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07342346509297688,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14401102.0,
+       "vllm:prefix_cache_hits_total": 11377824.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 12010056.0,
+       "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7894757526526105,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07257662216822307,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12010056.0,
+       "vllm:prefix_cache_hits_total": 9481648.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     }
+    },
+    {
+     "seconds": 1798142759.4,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14401102.0,
+       "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7900662046557271,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07342346509297688,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14401102.0,
+       "vllm:prefix_cache_hits_total": 11377824.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 12010056.0,
+       "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7894757526526105,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07257662216822307,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12010056.0,
+       "vllm:prefix_cache_hits_total": 9481648.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     }
+    },
+    {
+     "seconds": 1798142761.0,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14401102.0,
+       "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7900662046557271,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07342346509297688,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14401102.0,
+       "vllm:prefix_cache_hits_total": 11377824.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4098939929328622
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 12010056.0,
+       "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7894757526526105,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07257662216822307,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12010056.0,
+       "vllm:prefix_cache_hits_total": 9481648.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4098939929328622
+      }
+     }
+    },
+    {
+     "seconds": 1798142762.6,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 14401102.0,
+       "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7900662046557271,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07342346509297688,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14401102.0,
+       "vllm:prefix_cache_hits_total": 11377824.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4428739693757362
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 12010056.0,
+       "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.7894757526526105,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07257662216822307,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12010056.0,
+       "vllm:prefix_cache_hits_total": 9481648.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4428739693757362
+      }
+     }
+    }
+   ]
+  },
+  "afterwards": {
+   "A": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 14403768.0,
+     "vllm:gpu_prefix_cache_hits_total": 11377824.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.7899199709409371,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": null,
+     "vllm:kv_cache_usage_perc": null,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": -1.0,
+     "vllm:avg_latency": 37.24381055196126,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 14403768.0,
+     "vllm:prefix_cache_hits_total": 11377824.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   },
+   "B": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 12012722.0,
+     "vllm:gpu_prefix_cache_hits_total": 9481648.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.7893005432074429,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": null,
+     "vllm:kv_cache_usage_perc": null,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": -1.0,
+     "vllm:avg_latency": 37.34020951112112,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 12012722.0,
+     "vllm:prefix_cache_hits_total": 9481648.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   }
+  },
+  "metrics_page": "# HELP python_gc_objects_collected_total Objects collected during gc\n# TYPE python_gc_objects_collected_total counter\npython_gc_objects_collected_total{generation=\"0\"} 9762.0\npython_gc_objects_collected_total{generation=\"1\"} 1035.0\npython_gc_objects_collected_total{generation=\"2\"} 309.0\n# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC\n# TYPE python_gc_objects_uncollectable_total counter\npython_gc_objects_uncollectable_total{generation=\"0\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"1\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"2\"} 0.0\n# HELP python_gc_collections_total Number of times this generation was collected\n# TYPE python_gc_collections_total counter\npython_gc_collections_total{generation=\"0\"} 1497.0\npython_gc_collections_total{generation=\"1\"} 136.0\npython_gc_collections_total{generation=\"2\"} 9.0\n# HELP python_info Python platform information\n# TYPE python_info gauge\npython_info{implementation=\"CPython\",major=\"3\",minor=\"12\",patchlevel=\"3\",version=\"3.12.3\"} 1.0\n# HELP process_virtual_memory_bytes Virtual memory size in bytes.\n# TYPE process_virtual_memory_bytes gauge\nprocess_virtual_memory_bytes 1.3863473152e+010\n# HELP process_resident_memory_bytes Resident memory size in bytes.\n# TYPE process_resident_memory_bytes gauge\nprocess_resident_memory_bytes 1.12236544e+09\n# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.\n# TYPE process_start_time_seconds gauge\nprocess_start_time_seconds 1.79814272251e+09\n# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.\n# TYPE process_cpu_seconds_total counter\nprocess_cpu_seconds_total 16.48\n# HELP process_open_fds Number of open file descriptors.\n# TYPE process_open_fds gauge\nprocess_open_fds 32.0\n# HELP process_max_fds Maximum number of open file descriptors.\n# TYPE process_max_fds gauge\nprocess_max_fds 1.048576e+06\n# HELP vllm:semantic_cache_hits Number of semantic cache hits\n# TYPE vllm:semantic_cache_hits gauge\n# HELP vllm:semantic_cache_misses Number of semantic cache misses\n# TYPE vllm:semantic_cache_misses gauge\n# HELP vllm:semantic_cache_hit_ratio Ratio of semantic cache hits to total lookups\n# TYPE vllm:semantic_cache_hit_ratio gauge\n# HELP vllm:semantic_cache_size Number of entries in the semantic cache\n# TYPE vllm:semantic_cache_size gauge\n# HELP vllm:semantic_cache_latency Average latency for semantic cache lookups\n# TYPE vllm:semantic_cache_latency gauge\n# HELP vllm:num_requests_running Number of running requests\n# TYPE vllm:num_requests_running gauge\nvllm:num_requests_running{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_requests_running{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:num_requests_waiting Number of waiting requests\n# TYPE vllm:num_requests_waiting gauge\n# HELP vllm:gpu_prefix_cache_hit_rate GPU Prefix Cache Hit Rate\n# TYPE vllm:gpu_prefix_cache_hit_rate gauge\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8101\"} 0.7899199709409371\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8102\"} 0.7893005432074429\n# HELP vllm:gpu_prefix_cache_hits_total Total GPU Prefix Cache Hits\n# TYPE vllm:gpu_prefix_cache_hits_total gauge\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8101\"} 1.1377824e+07\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8102\"} 9.481648e+06\n# HELP vllm:gpu_prefix_cache_queries_total Total GPU Prefix Cache Queries\n# TYPE vllm:gpu_prefix_cache_queries_total gauge\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8101\"} 1.4403768e+07\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8102\"} 1.2012722e+07\n# HELP vllm:current_qps Current Queries Per Second\n# TYPE vllm:current_qps gauge\nvllm:current_qps{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:current_qps{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:avg_decoding_length Average Decoding Length\n# TYPE vllm:avg_decoding_length gauge\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8101\"} -1.0\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8102\"} -1.0\n# HELP vllm:num_prefill_requests Number of Prefill Requests\n# TYPE vllm:num_prefill_requests gauge\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:num_decoding_requests Number of Decoding Requests\n# TYPE vllm:num_decoding_requests gauge\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:num_incoming_requests_total Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_total counter\nvllm:num_incoming_requests_total{model=\"Qwen/Qwen3-0.6B\"} 324.0\n# HELP vllm:num_incoming_requests_created Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_created gauge\nvllm:num_incoming_requests_created{model=\"Qwen/Qwen3-0.6B\"} 1.79814273446647e+09\n# HELP vllm:healthy_pods_total Number of healthy vLLM pods\n# TYPE vllm:healthy_pods_total gauge\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8101\"} 1.0\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8102\"} 1.0\n# HELP vllm:avg_latency Average end-to-end request latency\n# TYPE vllm:avg_latency gauge\nvllm:avg_latency{server=\"http://127.0.0.1:8101\"} 37.24381055196126\nvllm:avg_latency{server=\"http://127.0.0.1:8102\"} 37.34020951112112\n# HELP vllm:avg_itl Average Inter-Token Latency\n# TYPE vllm:avg_itl gauge\nvllm:avg_itl{server=\"http://127.0.0.1:8101\"} -1.0\nvllm:avg_itl{server=\"http://127.0.0.1:8102\"} -1.0\n# HELP vllm:num_requests_swapped Number of swapped requests\n# TYPE vllm:num_requests_swapped gauge\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:input_tokens_total Total input tokens processed\n# TYPE vllm:input_tokens_total counter\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 27475.0\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 27483.0\n# HELP vllm:input_tokens_created Total input tokens processed\n# TYPE vllm:input_tokens_created gauge\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981427345892394e+09\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981427347011352e+09\n# HELP vllm:output_tokens_total Total output tokens generated\n# TYPE vllm:output_tokens_total counter\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 90096.0\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 90096.0\n# HELP vllm:output_tokens_created Total output tokens generated\n# TYPE vllm:output_tokens_created gauge\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981427345892587e+09\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.798142734701153e+09\n# HELP vllm:request_errors_total Total request errors\n# TYPE vllm:request_errors_total counter\n# HELP vllm:request_latency_seconds End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds histogram\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 5587.45414018631\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 5601.903913259506\n# HELP vllm:request_latency_seconds_created End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds_created gauge\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 1.798142734589316e+09\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 1.7981427347012067e+09\n# HELP router_cpu_usage_percent CPU usage percent\n# TYPE router_cpu_usage_percent gauge\nrouter_cpu_usage_percent 0.0\n# HELP router_memory_usage_percent Memory usage percent\n# TYPE router_memory_usage_percent gauge\nrouter_memory_usage_percent 14.7\n# HELP router_disk_usage_percent Disk usage percent\n# TYPE router_disk_usage_percent gauge\nrouter_disk_usage_percent 4.5\n",
+  "errors_in_log": []
+ },
+ "p1170": {
+  "prefix cache": {
+   "answers": {
+    "200": 24
+   },
+   "engines_before": {
+    "A": {
+     "vllm:prefix_cache_queries_total": 14403768.0,
+     "vllm:prefix_cache_hits_total": 11377824.0
+    },
+    "B": {
+     "vllm:prefix_cache_queries_total": 12012722.0,
+     "vllm:prefix_cache_hits_total": 9481648.0
+    }
+   },
+   "after": {
+    "A": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 0.0,
+      "vllm:gpu_prefix_cache_hits_total": 0.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": -1.0,
+      "vllm:avg_latency": 0.0737403432528178,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 14426707.0,
+      "vllm:prefix_cache_hits_total": 11398592.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    },
+    "B": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 0.0,
+      "vllm:gpu_prefix_cache_hits_total": 0.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": -1.0,
+      "vllm:avg_latency": 0.07250638802846272,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 12035661.0,
+      "vllm:prefix_cache_hits_total": 9502416.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    }
+   }
+  },
+  "queue": {
+   "answers": {
+    "200": 300
+   },
+   "readings": [
+    {
+     "seconds": 1798142847.8,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.24687868080094233,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.0737403432528178,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14428581.0,
+       "vllm:prefix_cache_hits_total": 11398592.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2577149587750295
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.24687868080094233,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07250638802846272,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12037535.0,
+       "vllm:prefix_cache_hits_total": 9502416.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.25912838633686686
+      }
+     }
+    },
+    {
+     "seconds": 1798142849.4,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.24687868080094233,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.0737403432528178,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14428581.0,
+       "vllm:prefix_cache_hits_total": 11398592.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.29870435806831563
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.24687868080094233,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07250638802846272,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12037535.0,
+       "vllm:prefix_cache_hits_total": 9502416.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.30129564193168434
+      }
+     }
+    },
+    {
+     "seconds": 1798142851.0,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.24687868080094233,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.0737403432528178,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14428581.0,
+       "vllm:prefix_cache_hits_total": 11398592.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.24687868080094233,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07250638802846272,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12037535.0,
+       "vllm:prefix_cache_hits_total": 9502416.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     }
+    },
+    {
+     "seconds": 1798142852.7,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.0737403432528178,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14428581.0,
+       "vllm:prefix_cache_hits_total": 11398592.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07250638802846272,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12037535.0,
+       "vllm:prefix_cache_hits_total": 9502416.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     }
+    },
+    {
+     "seconds": 1798142854.3,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.0737403432528178,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14428581.0,
+       "vllm:prefix_cache_hits_total": 11398592.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4117785630153121
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07250638802846272,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12037535.0,
+       "vllm:prefix_cache_hits_total": 9502416.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4101295641931685
+      }
+     }
+    },
+    {
+     "seconds": 1798142855.9,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.0737403432528178,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14428581.0,
+       "vllm:prefix_cache_hits_total": 11398592.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4442873969375736
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": -1.0,
+       "vllm:avg_latency": 0.07250638802846272,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12037535.0,
+       "vllm:prefix_cache_hits_total": 9502416.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4428739693757362
+      }
+     }
+    }
+   ]
+  },
+  "afterwards": {
+   "A": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 0.0,
+     "vllm:gpu_prefix_cache_hits_total": 0.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": -1.0,
+     "vllm:avg_latency": 37.23961655457815,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 14431247.0,
+     "vllm:prefix_cache_hits_total": 11398592.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   },
+   "B": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 0.0,
+     "vllm:gpu_prefix_cache_hits_total": 0.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": -1.0,
+     "vllm:avg_latency": 37.33193633874257,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 12040201.0,
+     "vllm:prefix_cache_hits_total": 9502416.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   }
+  },
+  "metrics_page": "# HELP python_gc_objects_collected_total Objects collected during gc\n# TYPE python_gc_objects_collected_total counter\npython_gc_objects_collected_total{generation=\"0\"} 9762.0\npython_gc_objects_collected_total{generation=\"1\"} 1035.0\npython_gc_objects_collected_total{generation=\"2\"} 309.0\n# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC\n# TYPE python_gc_objects_uncollectable_total counter\npython_gc_objects_uncollectable_total{generation=\"0\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"1\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"2\"} 0.0\n# HELP python_gc_collections_total Number of times this generation was collected\n# TYPE python_gc_collections_total counter\npython_gc_collections_total{generation=\"0\"} 1497.0\npython_gc_collections_total{generation=\"1\"} 136.0\npython_gc_collections_total{generation=\"2\"} 9.0\n# HELP python_info Python platform information\n# TYPE python_info gauge\npython_info{implementation=\"CPython\",major=\"3\",minor=\"12\",patchlevel=\"3\",version=\"3.12.3\"} 1.0\n# HELP process_virtual_memory_bytes Virtual memory size in bytes.\n# TYPE process_virtual_memory_bytes gauge\nprocess_virtual_memory_bytes 1.3863460864e+010\n# HELP process_resident_memory_bytes Resident memory size in bytes.\n# TYPE process_resident_memory_bytes gauge\nprocess_resident_memory_bytes 1.122021376e+09\n# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.\n# TYPE process_start_time_seconds gauge\nprocess_start_time_seconds 1.79814281581e+09\n# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.\n# TYPE process_cpu_seconds_total counter\nprocess_cpu_seconds_total 16.4\n# HELP process_open_fds Number of open file descriptors.\n# TYPE process_open_fds gauge\nprocess_open_fds 32.0\n# HELP process_max_fds Maximum number of open file descriptors.\n# TYPE process_max_fds gauge\nprocess_max_fds 1.048576e+06\n# HELP vllm:semantic_cache_hits Number of semantic cache hits\n# TYPE vllm:semantic_cache_hits gauge\n# HELP vllm:semantic_cache_misses Number of semantic cache misses\n# TYPE vllm:semantic_cache_misses gauge\n# HELP vllm:semantic_cache_hit_ratio Ratio of semantic cache hits to total lookups\n# TYPE vllm:semantic_cache_hit_ratio gauge\n# HELP vllm:semantic_cache_size Number of entries in the semantic cache\n# TYPE vllm:semantic_cache_size gauge\n# HELP vllm:semantic_cache_latency Average latency for semantic cache lookups\n# TYPE vllm:semantic_cache_latency gauge\n# HELP vllm:num_requests_running Number of running requests\n# TYPE vllm:num_requests_running gauge\nvllm:num_requests_running{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_requests_running{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_requests_waiting Number of waiting requests\n# TYPE vllm:num_requests_waiting gauge\nvllm:num_requests_waiting{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_requests_waiting{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:kv_cache_usage_perc GPU KV-cache usage\n# TYPE vllm:kv_cache_usage_perc gauge\nvllm:kv_cache_usage_perc{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 0.0\nvllm:kv_cache_usage_perc{model_name=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_hit_rate GPU Prefix Cache Hit Rate\n# TYPE vllm:gpu_prefix_cache_hit_rate gauge\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_hits_total Total GPU Prefix Cache Hits\n# TYPE vllm:gpu_prefix_cache_hits_total gauge\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_queries_total Total GPU Prefix Cache Queries\n# TYPE vllm:gpu_prefix_cache_queries_total gauge\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:current_qps Current Queries Per Second\n# TYPE vllm:current_qps gauge\nvllm:current_qps{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:current_qps{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:avg_decoding_length Average Decoding Length\n# TYPE vllm:avg_decoding_length gauge\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8102\"} -1.0\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8101\"} -1.0\n# HELP vllm:num_prefill_requests Number of Prefill Requests\n# TYPE vllm:num_prefill_requests gauge\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_decoding_requests Number of Decoding Requests\n# TYPE vllm:num_decoding_requests gauge\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:num_incoming_requests_total Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_total counter\nvllm:num_incoming_requests_total{model=\"Qwen/Qwen3-0.6B\"} 324.0\n# HELP vllm:num_incoming_requests_created Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_created gauge\nvllm:num_incoming_requests_created{model=\"Qwen/Qwen3-0.6B\"} 1.798142827769037e+09\n# HELP vllm:healthy_pods_total Number of healthy vLLM pods\n# TYPE vllm:healthy_pods_total gauge\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8101\"} 1.0\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8102\"} 1.0\n# HELP vllm:avg_latency Average end-to-end request latency\n# TYPE vllm:avg_latency gauge\nvllm:avg_latency{server=\"http://127.0.0.1:8102\"} 37.33193633874257\nvllm:avg_latency{server=\"http://127.0.0.1:8101\"} 37.23961655457815\n# HELP vllm:avg_itl Average Inter-Token Latency\n# TYPE vllm:avg_itl gauge\nvllm:avg_itl{server=\"http://127.0.0.1:8102\"} -1.0\nvllm:avg_itl{server=\"http://127.0.0.1:8101\"} -1.0\n# HELP vllm:num_requests_swapped Number of swapped requests\n# TYPE vllm:num_requests_swapped gauge\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8102\"} 0.0\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8101\"} 0.0\n# HELP vllm:input_tokens_total Total input tokens processed\n# TYPE vllm:input_tokens_total counter\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 27479.0\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 27479.0\n# HELP vllm:input_tokens_created Total input tokens processed\n# TYPE vllm:input_tokens_created gauge\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981428278910096e+09\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981428280024233e+09\n# HELP vllm:output_tokens_total Total output tokens generated\n# TYPE vllm:output_tokens_total counter\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 90096.0\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 90096.0\n# HELP vllm:output_tokens_created Total output tokens generated\n# TYPE vllm:output_tokens_created gauge\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981428278910298e+09\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981428280024407e+09\n# HELP vllm:request_errors_total Total request errors\n# TYPE vllm:request_errors_total counter\n# HELP vllm:request_latency_seconds End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds histogram\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 5586.8289976119995\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 5600.662115573883\n# HELP vllm:request_latency_seconds_created End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds_created gauge\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 1.7981428278910878e+09\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 1.7981428280024958e+09\n# HELP router_cpu_usage_percent CPU usage percent\n# TYPE router_cpu_usage_percent gauge\nrouter_cpu_usage_percent 0.0\n# HELP router_memory_usage_percent Memory usage percent\n# TYPE router_memory_usage_percent gauge\nrouter_memory_usage_percent 14.7\n# HELP router_disk_usage_percent Disk usage percent\n# TYPE router_disk_usage_percent gauge\nrouter_disk_usage_percent 4.5\n",
+  "errors_in_log": []
+ },
+ "p1206": {
+  "prefix cache": {
+   "answers": {
+    "200": 24
+   },
+   "engines_before": {
+    "A": {
+     "vllm:prefix_cache_queries_total": 14431247.0,
+     "vllm:prefix_cache_hits_total": 11398592.0
+    },
+    "B": {
+     "vllm:prefix_cache_queries_total": 12040201.0,
+     "vllm:prefix_cache_hits_total": 9502416.0
+    }
+   },
+   "after": {
+    "A": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 0.0,
+      "vllm:gpu_prefix_cache_hits_total": 0.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": null,
+      "vllm:kv_cache_usage_perc": null,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": 0.00012413660685221353,
+      "vllm:avg_latency": 0.07302393515904744,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 14454186.0,
+      "vllm:prefix_cache_hits_total": 11419360.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    },
+    "B": {
+     "router": {
+      "vllm:gpu_prefix_cache_queries_total": 0.0,
+      "vllm:gpu_prefix_cache_hits_total": 0.0,
+      "vllm:gpu_prefix_cache_hit_rate": 0.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": null,
+      "vllm:kv_cache_usage_perc": null,
+      "vllm:num_prefill_requests": 0.0,
+      "vllm:num_decoding_requests": 0.0,
+      "vllm:avg_decoding_length": 0.00011444091796875,
+      "vllm:avg_latency": 0.0717435081799825,
+      "vllm:num_requests_swapped": 0.0,
+      "vllm:healthy_pods_total": 1.0
+     },
+     "engine": {
+      "vllm:prefix_cache_queries_total": 12063140.0,
+      "vllm:prefix_cache_hits_total": 9523184.0,
+      "vllm:num_requests_running": 0.0,
+      "vllm:num_requests_waiting": 0.0,
+      "vllm:kv_cache_usage_perc": 0.0
+     }
+    }
+   }
+  },
+  "queue": {
+   "answers": {
+    "200": 300
+   },
+   "readings": [
+    {
+     "seconds": 1798142941.3,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012413660685221353,
+       "vllm:avg_latency": 0.07302393515904744,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14456060.0,
+       "vllm:prefix_cache_hits_total": 11419360.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.25912838633686686
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00011444091796875,
+       "vllm:avg_latency": 0.0717435081799825,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12065014.0,
+       "vllm:prefix_cache_hits_total": 9523184.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2567726737338045
+      }
+     }
+    },
+    {
+     "seconds": 1798142942.9,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012413660685221353,
+       "vllm:avg_latency": 0.07302393515904744,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14456060.0,
+       "vllm:prefix_cache_hits_total": 11419360.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.30247349823321557
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00011444091796875,
+       "vllm:avg_latency": 0.0717435081799825,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12065014.0,
+       "vllm:prefix_cache_hits_total": 9523184.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.2975265017667844
+      }
+     }
+    },
+    {
+     "seconds": 1798142944.6,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012413660685221353,
+       "vllm:avg_latency": 0.07302393515904744,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14456060.0,
+       "vllm:prefix_cache_hits_total": 11419360.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00011444091796875,
+       "vllm:avg_latency": 0.0717435081799825,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12065014.0,
+       "vllm:prefix_cache_hits_total": 9523184.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.33733804475853946
+      }
+     }
+    },
+    {
+     "seconds": 1798142946.2,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012413660685221353,
+       "vllm:avg_latency": 0.07302393515904744,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14456060.0,
+       "vllm:prefix_cache_hits_total": 11419360.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00011444091796875,
+       "vllm:avg_latency": 0.0717435081799825,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12065014.0,
+       "vllm:prefix_cache_hits_total": 9523184.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.3797408716136631
+      }
+     }
+    },
+    {
+     "seconds": 1798142947.8,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012413660685221353,
+       "vllm:avg_latency": 0.07302393515904744,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14456060.0,
+       "vllm:prefix_cache_hits_total": 11419360.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4127208480565371
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00011444091796875,
+       "vllm:avg_latency": 0.0717435081799825,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12065014.0,
+       "vllm:prefix_cache_hits_total": 9523184.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4127208480565371
+      }
+     }
+    },
+    {
+     "seconds": 1798142949.4,
+     "A": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00012413660685221353,
+       "vllm:avg_latency": 0.07302393515904744,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 14456060.0,
+       "vllm:prefix_cache_hits_total": 11419360.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.4435806831566549
+      }
+     },
+     "B": {
+      "router": {
+       "vllm:gpu_prefix_cache_queries_total": 0.0,
+       "vllm:gpu_prefix_cache_hits_total": 0.0,
+       "vllm:gpu_prefix_cache_hit_rate": 0.0,
+       "vllm:num_requests_running": 150.0,
+       "vllm:num_requests_waiting": null,
+       "vllm:kv_cache_usage_perc": null,
+       "vllm:num_prefill_requests": 150.0,
+       "vllm:num_decoding_requests": 0.0,
+       "vllm:avg_decoding_length": 0.00011444091796875,
+       "vllm:avg_latency": 0.0717435081799825,
+       "vllm:num_requests_swapped": 0.0,
+       "vllm:healthy_pods_total": 1.0
+      },
+      "engine": {
+       "vllm:prefix_cache_queries_total": 12065014.0,
+       "vllm:prefix_cache_hits_total": 9523184.0,
+       "vllm:num_requests_running": 64.0,
+       "vllm:num_requests_waiting": 86.0,
+       "vllm:kv_cache_usage_perc": 0.44310954063604235
+      }
+     }
+    }
+   ]
+  },
+  "afterwards": {
+   "A": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 0.0,
+     "vllm:gpu_prefix_cache_hits_total": 0.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": null,
+     "vllm:kv_cache_usage_perc": null,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": 9.167353312174479e-05,
+     "vllm:avg_latency": 37.20375677744548,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 14458726.0,
+     "vllm:prefix_cache_hits_total": 11419360.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   },
+   "B": {
+    "router": {
+     "vllm:gpu_prefix_cache_queries_total": 0.0,
+     "vllm:gpu_prefix_cache_hits_total": 0.0,
+     "vllm:gpu_prefix_cache_hit_rate": 0.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": null,
+     "vllm:kv_cache_usage_perc": null,
+     "vllm:num_prefill_requests": 0.0,
+     "vllm:num_decoding_requests": 0.0,
+     "vllm:avg_decoding_length": 0.00010686556498209636,
+     "vllm:avg_latency": 37.30942158381144,
+     "vllm:num_requests_swapped": 0.0,
+     "vllm:healthy_pods_total": 1.0
+    },
+    "engine": {
+     "vllm:prefix_cache_queries_total": 12067680.0,
+     "vllm:prefix_cache_hits_total": 9523184.0,
+     "vllm:num_requests_running": 0.0,
+     "vllm:num_requests_waiting": 0.0,
+     "vllm:kv_cache_usage_perc": 0.0
+    }
+   }
+  },
+  "metrics_page": "# HELP python_gc_objects_collected_total Objects collected during gc\n# TYPE python_gc_objects_collected_total counter\npython_gc_objects_collected_total{generation=\"0\"} 9762.0\npython_gc_objects_collected_total{generation=\"1\"} 1035.0\npython_gc_objects_collected_total{generation=\"2\"} 309.0\n# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC\n# TYPE python_gc_objects_uncollectable_total counter\npython_gc_objects_uncollectable_total{generation=\"0\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"1\"} 0.0\npython_gc_objects_uncollectable_total{generation=\"2\"} 0.0\n# HELP python_gc_collections_total Number of times this generation was collected\n# TYPE python_gc_collections_total counter\npython_gc_collections_total{generation=\"0\"} 1497.0\npython_gc_collections_total{generation=\"1\"} 136.0\npython_gc_collections_total{generation=\"2\"} 9.0\n# HELP python_info Python platform information\n# TYPE python_info gauge\npython_info{implementation=\"CPython\",major=\"3\",minor=\"12\",patchlevel=\"3\",version=\"3.12.3\"} 1.0\n# HELP process_virtual_memory_bytes Virtual memory size in bytes.\n# TYPE process_virtual_memory_bytes gauge\nprocess_virtual_memory_bytes 1.3863419904e+010\n# HELP process_resident_memory_bytes Resident memory size in bytes.\n# TYPE process_resident_memory_bytes gauge\nprocess_resident_memory_bytes 1.122840576e+09\n# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.\n# TYPE process_start_time_seconds gauge\nprocess_start_time_seconds 1.79814290883e+09\n# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.\n# TYPE process_cpu_seconds_total counter\nprocess_cpu_seconds_total 16.66\n# HELP process_open_fds Number of open file descriptors.\n# TYPE process_open_fds gauge\nprocess_open_fds 32.0\n# HELP process_max_fds Maximum number of open file descriptors.\n# TYPE process_max_fds gauge\nprocess_max_fds 1.048576e+06\n# HELP vllm:semantic_cache_hits Number of semantic cache hits\n# TYPE vllm:semantic_cache_hits gauge\n# HELP vllm:semantic_cache_misses Number of semantic cache misses\n# TYPE vllm:semantic_cache_misses gauge\n# HELP vllm:semantic_cache_hit_ratio Ratio of semantic cache hits to total lookups\n# TYPE vllm:semantic_cache_hit_ratio gauge\n# HELP vllm:semantic_cache_size Number of entries in the semantic cache\n# TYPE vllm:semantic_cache_size gauge\n# HELP vllm:semantic_cache_latency Average latency for semantic cache lookups\n# TYPE vllm:semantic_cache_latency gauge\n# HELP vllm:num_requests_running Number of running requests\n# TYPE vllm:num_requests_running gauge\nvllm:num_requests_running{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_requests_running{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:num_requests_waiting Number of waiting requests\n# TYPE vllm:num_requests_waiting gauge\n# HELP vllm:gpu_prefix_cache_hit_rate GPU Prefix Cache Hit Rate\n# TYPE vllm:gpu_prefix_cache_hit_rate gauge\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_hit_rate{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_hits_total Total GPU Prefix Cache Hits\n# TYPE vllm:gpu_prefix_cache_hits_total gauge\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_hits_total{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:gpu_prefix_cache_queries_total Total GPU Prefix Cache Queries\n# TYPE vllm:gpu_prefix_cache_queries_total gauge\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:gpu_prefix_cache_queries_total{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:current_qps Current Queries Per Second\n# TYPE vllm:current_qps gauge\nvllm:current_qps{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:current_qps{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:avg_decoding_length Average Decoding Length\n# TYPE vllm:avg_decoding_length gauge\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8101\"} 9.167353312174479e-05\nvllm:avg_decoding_length{server=\"http://127.0.0.1:8102\"} 0.00010686556498209636\n# HELP vllm:num_prefill_requests Number of Prefill Requests\n# TYPE vllm:num_prefill_requests gauge\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_prefill_requests{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:num_decoding_requests Number of Decoding Requests\n# TYPE vllm:num_decoding_requests gauge\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_decoding_requests{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:num_incoming_requests_total Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_total counter\nvllm:num_incoming_requests_total{model=\"Qwen/Qwen3-0.6B\"} 324.0\n# HELP vllm:num_incoming_requests_created Total valid incoming requests to router (including when no backends available).\n# TYPE vllm:num_incoming_requests_created gauge\nvllm:num_incoming_requests_created{model=\"Qwen/Qwen3-0.6B\"} 1.7981429212871206e+09\n# HELP vllm:healthy_pods_total Number of healthy vLLM pods\n# TYPE vllm:healthy_pods_total gauge\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8101\"} 1.0\nvllm:healthy_pods_total{server=\"http://127.0.0.1:8102\"} 1.0\n# HELP vllm:avg_latency Average end-to-end request latency\n# TYPE vllm:avg_latency gauge\nvllm:avg_latency{server=\"http://127.0.0.1:8101\"} 37.20375677744548\nvllm:avg_latency{server=\"http://127.0.0.1:8102\"} 37.30942158381144\n# HELP vllm:avg_itl Average Inter-Token Latency\n# TYPE vllm:avg_itl gauge\nvllm:avg_itl{server=\"http://127.0.0.1:8101\"} -1.0\nvllm:avg_itl{server=\"http://127.0.0.1:8102\"} -1.0\n# HELP vllm:num_requests_swapped Number of swapped requests\n# TYPE vllm:num_requests_swapped gauge\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8101\"} 0.0\nvllm:num_requests_swapped{server=\"http://127.0.0.1:8102\"} 0.0\n# HELP vllm:input_tokens_total Total input tokens processed\n# TYPE vllm:input_tokens_total counter\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 27479.0\nvllm:input_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 27479.0\n# HELP vllm:input_tokens_created Total input tokens processed\n# TYPE vllm:input_tokens_created gauge\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.7981429214096203e+09\nvllm:input_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981429215210414e+09\n# HELP vllm:output_tokens_total Total output tokens generated\n# TYPE vllm:output_tokens_total counter\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 90096.0\nvllm:output_tokens_total{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 90096.0\n# HELP vllm:output_tokens_created Total output tokens generated\n# TYPE vllm:output_tokens_created gauge\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\"} 1.798142921409641e+09\nvllm:output_tokens_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\"} 1.7981429215210586e+09\n# HELP vllm:request_errors_total Total request errors\n# TYPE vllm:request_errors_total counter\n# HELP vllm:request_latency_seconds End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds histogram\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 5581.441702365875\nvllm:request_latency_seconds_bucket{le=\"0.05\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 0.0\nvllm:request_latency_seconds_bucket{le=\"0.1\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 11.0\nvllm:request_latency_seconds_bucket{le=\"0.25\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"0.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"1.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"2.5\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"5.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"10.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 12.0\nvllm:request_latency_seconds_bucket{le=\"30.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 76.0\nvllm:request_latency_seconds_bucket{le=\"60.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"120.0\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_bucket{le=\"+Inf\",model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_count{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 162.0\nvllm:request_latency_seconds_sum{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 5597.276403188705\n# HELP vllm:request_latency_seconds_created End-to-end request latency observed at the router\n# TYPE vllm:request_latency_seconds_created gauge\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8101\",status=\"success\"} 1.7981429214097013e+09\nvllm:request_latency_seconds_created{model=\"Qwen/Qwen3-0.6B\",server=\"http://127.0.0.1:8102\",status=\"success\"} 1.7981429215211153e+09\n# HELP router_cpu_usage_percent CPU usage percent\n# TYPE router_cpu_usage_percent gauge\nrouter_cpu_usage_percent 1.7\n# HELP router_memory_usage_percent Memory usage percent\n# TYPE router_memory_usage_percent gauge\nrouter_memory_usage_percent 14.7\n# HELP router_disk_usage_percent Disk usage percent\n# TYPE router_disk_usage_percent gauge\nrouter_disk_usage_percent 4.5\n",
+  "errors_in_log": []
+ }
+}
